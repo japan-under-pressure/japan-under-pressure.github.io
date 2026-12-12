@@ -18,7 +18,7 @@ These files are under the MIT License below:
 - `docs/index.html`, `docs/app.js` and `docs/style.css`
 - `scripts/`
 - `docs/og.png`, `docs/icon.png` and `docs/favicon.svg`
-- The config files at the root
+- Every other file at the root
 
 ## Other terms
 
