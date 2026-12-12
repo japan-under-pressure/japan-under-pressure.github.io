@@ -1,0 +1,32 @@
+{
+    "name": "japan-under-pressure",
+    "private": true,
+    "description": "A sourced timeline of China's pressure on Japan.",
+    "type": "module",
+    "scripts": {
+        "dev": "http-server docs -a localhost -o /?dev -c-1",
+        "ids": "node scripts/ids.ts",
+        "feed": "node scripts/feed.ts",
+        "images": "node scripts/images.ts",
+        "senkaku": "node scripts/senkaku.ts",
+        "format": "oxfmt",
+        "lint": "oxlint",
+        "typecheck": "tsc"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.6",
+        "http-server": "^14.1.1",
+        "oxfmt": "^0.75.0",
+        "oxlint": "^1.90.0",
+        "sharp": "^0.35.6",
+        "typescript": "^7.0.2"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "pnpm",
+            "version": "12.16.1",
+            "onFail": "download"
+        }
+    },
+    "packageManager": "pnpm@12.16.1"
+}

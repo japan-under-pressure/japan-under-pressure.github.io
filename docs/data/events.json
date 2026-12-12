@@ -1,0 +1,1682 @@
+[
+    {
+        "id": "a44882f9",
+        "date": "2024-05-20",
+        "title": "China's ambassador says Japanese \"will be dragged into the flames\"",
+        "kind": "diplomacy",
+        "place": "Tokyo",
+        "text": "China's ambassador to Japan, Wu Jianghao, says that Japanese lawmakers' attendance at Lai Ching-te's inauguration in Taiwan \"sent an extremely wrong political signal\" and that Japanese people \"will be dragged into the flames\" if Japan gets involved in any attempt to divide China. On 22 May Chief Cabinet Secretary Yoshimasa Hayashi calls the remark \"very inappropriate\" and says Japan has lodged a strong protest with Beijing.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.aa.com.tr/en/asia-pacific/japan-lodges-protest-with-china-over-envoy-s-taiwan-comment/3226961"
+        ]
+    },
+    {
+        "id": "9e7653f0",
+        "date": "2024-06",
+        "title": "Chinese survey ship sets up a buoy north of Okinotori",
+        "kind": "sea",
+        "place": "Shikoku Basin",
+        "map": "https://www.google.com/maps/search/?api=1&query=Shikoku%20Basin",
+        "text": "The Chinese survey vessel Xiang Yang Hong 22 sets up a buoy in mid-June on the high seas north of Okinotori, in an area surrounded by Japan's exclusive economic zone. Japan's chief cabinet secretary Yoshimasa Hayashi calls it \"regrettable\" that China gave no explanation of the buoy's purpose.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.rfa.org/english/news/china/japan-china-buoy-protest-07072024213840.html"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Mao Ning says the buoy is for scientific research on the high seas, a \"well-established international practice\", and \"Japan has no right to interfere in such activities\".",
+            "source": "https://www.rfa.org/english/news/china/japan-china-buoy-protest-07072024213840.html"
+        },
+        "minor": true
+    },
+    {
+        "id": "65fbb337",
+        "date": "2024-06-24",
+        "title": "Man attacks a Japanese mother and son with a knife in Suzhou",
+        "kind": "diplomacy",
+        "place": "Suzhou",
+        "map": "https://www.google.com/maps/search/?api=1&query=Suzhou",
+        "text": "A man attacks a Japanese mother and her young son with a knife at a bus stop in Suzhou, and both are injured. A Chinese school bus attendant, Hu Youping, who tries to stop him dies two days later.",
+        "people": {
+            "injured": 2
+        },
+        "topics": ["attack-on-japanese"],
+        "sources": [
+            "https://www.rfa.org/english/news/china/japanese-school-stabbing-mother-child-06252024121137.html",
+            "https://www.rfa.org/english/news/china/japn-suzhou-knife-attack-06282024122557.html",
+            "https://en.wikipedia.org/wiki/2024_Suzhou_knife_attack"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Mao Ning calls the attack \"regrettable\" and an \"isolated incident\", and says such incidents \"could happen in any country in the world\".",
+            "source": "https://www.rfa.org/english/news/china/japanese-school-stabbing-mother-child-06252024121137.html"
+        },
+        "note": {
+            "text": "In January 2025 a court sentences the attacker to death, Japan's government says. Chief Cabinet Secretary Yoshimasa Hayashi says the ruling makes no reference to Japan; China's foreign ministry does not confirm the sentence.",
+            "source": "https://edition.cnn.com/2025/01/24/asia/china-death-sentence-stabbing-japanese-mother-child-intl-hnk/index.html"
+        }
+    },
+    {
+        "id": "a972ff77",
+        "date": "2024-08",
+        "title": "China indicts the Astellas employee for espionage",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China indicts the Astellas Pharma employee, held since March 2023, for espionage in mid-August.",
+        "topics": ["detention"],
+        "sources": [
+            "https://www.yahoo.com/news/japans-astellas-says-employee-indicted-105937148.html",
+            "https://en.wikipedia.org/wiki/Astellas_Pharma_espionage_case_in_China"
+        ],
+        "minor": true
+    },
+    {
+        "id": "ecf17686",
+        "date": "2024-08-26",
+        "title": "Chinese military plane enters Japan's airspace for the first time",
+        "kind": "air",
+        "place": "Danjo Islands, Nagasaki",
+        "map": "https://www.google.com/maps/search/?api=1&query=Danjo%20Islands",
+        "text": "A Chinese military Y-9 surveillance plane enters Japan's airspace over the Danjo Islands for about two minutes. Japan scrambles fighter jets and summons China's acting ambassador Shi Yong to protest.",
+        "topics": ["airspace"],
+        "sources": [
+            "https://www.aljazeera.com/news/2024/8/27/japan-says-china-airspace-incursion-serious-violation-of-our-sovereignty",
+            "https://www.business-standard.com/external-affairs-defence-security/news/japan-protests-over-chinese-survey-ship-entering-its-territorial-waters-124083100396_1.html"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian says on 27 August that China has no intention to violate any country's airspace.",
+            "source": "https://www.business-standard.com/external-affairs-defence-security/news/japan-protests-over-chinese-survey-ship-entering-its-territorial-waters-124083100396_1.html"
+        }
+    },
+    {
+        "id": "0b1f62a2",
+        "date": "2024-08-31",
+        "title": "Chinese survey ship enters Japan's waters off Kagoshima",
+        "kind": "sea",
+        "place": "Off Kagoshima",
+        "topics": ["japan-protest", "survey"],
+        "text": "A Chinese survey ship is in Japan's territorial waters off Kagoshima Prefecture from 6 am to just before 8 am, monitored by a Japanese navy ship and aircraft. Japan lodges a formal protest through China's embassy and expresses strong concern. It is five days after a Chinese military aircraft entered Japan's airspace for the first time.",
+        "sources": [
+            "https://www.business-standard.com/external-affairs-defence-security/news/japan-protests-over-chinese-survey-ship-entering-its-territorial-waters-124083100396_1.html"
+        ],
+        "minor": true
+    },
+    {
+        "id": "613ae10b",
+        "date": "2024-09-18",
+        "title": "Chinese carrier enters Japan's contiguous zone for the first time",
+        "kind": "sea",
+        "place": "Off Yonaguni, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Yonaguni%20Island",
+        "text": "The Chinese carrier Liaoning sails between Yonaguni and Iriomote islands into Japan's contiguous zone, a first for a Chinese carrier.",
+        "sources": [
+            "https://www.voanews.com/a/japan-says-chinese-carrier-entered-its-contiguous-waters-for-first-time/7788746.html"
+        ],
+        "posts": [
+            "https://x.com/jointstaffpa/status/1836303711771201752",
+            "https://ghostarchive.org/archive/hs3c0"
+        ],
+        "image": {
+            "file": "Liaoning_(CV-16).jpg",
+            "alt": "The Chinese carrier Liaoning.",
+            "credit": "辽宁号航母123",
+            "license": "Public domain"
+        },
+        "topics": ["carrier-move"]
+    },
+    {
+        "id": "b27a2f01",
+        "date": "2024-09-18",
+        "title": "Japanese boy, 10, stabbed to death near his school in Shenzhen",
+        "kind": "diplomacy",
+        "place": "Shenzhen",
+        "map": "https://www.google.com/maps/search/?api=1&query=Shenzhen",
+        "text": "A man stabs a ten-year-old Japanese schoolboy about 200 m from the gate of the Shenzhen Japanese School, and the boy dies the next day. Japan's foreign minister Yoko Kamikawa asks China for a detailed explanation. Chinese authorities give no motive, and censors delete articles citing Japanese media reports, according to CNN.",
+        "people": {
+            "killed": 1
+        },
+        "topics": ["attack-on-japanese"],
+        "sources": [
+            "https://www.aljazeera.com/news/2024/9/19/child-dies-after-stabbing-near-japanese-school-in-china",
+            "https://www.cnn.com/2024/09/19/china/china-knife-attack-japanese-school-boy-dies-intl-hnk/index.html",
+            "https://en.wikipedia.org/wiki/2024_Shenzhen_stabbing"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesman Lin Jian says \"China expresses its regret and sadness that this kind of unfortunate incident occurred\".",
+            "source": "https://www.aljazeera.com/news/2024/9/19/child-dies-after-stabbing-near-japanese-school-in-china"
+        },
+        "note": {
+            "text": "The attacker, Zhong Changchun, is sentenced to death in January 2025 and later executed. The verdict makes no mention of Japan, Japanese officials say.",
+            "source": "https://www.bbc.com/news/articles/c2kv93y4289o"
+        }
+    },
+    {
+        "id": "39c31e6d",
+        "date": "2025-01-08",
+        "title": "Japan's police tie 200 cyberattacks to China-linked MirrorFace",
+        "kind": "cyber",
+        "place": "Tokyo",
+        "text": "Japan's National Police Agency links more than 200 cyberattacks from 2019 to 2024 to MirrorFace, a Chinese hacking group, and calls them systematic attacks linked to China aimed at stealing data on national security and advanced technology. Targets include the foreign and defense ministries and the space agency JAXA.",
+        "sources": [
+            "https://techxplore.com/news/2025-01-japan-links-chinese-hacker-mirrorface.html"
+        ]
+    },
+    {
+        "id": "edb4f60b",
+        "date": "2025-05-03",
+        "title": "China Coast Guard helicopter enters Japan's airspace at the Senkakus",
+        "kind": "air",
+        "place": "Senkaku Islands",
+        "topics": ["airspace", "senkaku-entry", "japan-protest"],
+        "text": "A helicopter launched from a China Coast Guard ship flies in Japan's territorial airspace near the Senkaku Islands for about 15 minutes, while four coast guard ships enter Japan's territorial waters. NHK reports it is the first time a Chinese government helicopter has entered Japan's airspace off the islands. Japan's vice foreign minister lodges a strong protest with China's ambassador.",
+        "sources": [
+            "https://malaymail.com/news/world/2025/05/04/tokyo-lodges-strong-protest-against-china-after-helicopter-breaches-airspace-ships-enter-territorial-waters/175526"
+        ],
+        "china": {
+            "text": "China Coast Guard spokesman Liu Dejun says the coast guard used a helicopter to \"expel\" a Japanese civilian aircraft that \"illegally entered\" the islands' airspace at 11:19 am and left five minutes later.",
+            "source": "https://malaymail.com/news/world/2025/05/04/tokyo-lodges-strong-protest-against-china-after-helicopter-breaches-airspace-ships-enter-territorial-waters/175526"
+        }
+    },
+    {
+        "id": "7c095697",
+        "date": "2025-05-11",
+        "title": "Chinese research ship lowers a pipe in Japan's zone",
+        "kind": "sea",
+        "place": "North of Taisho Island, Senkakus",
+        "text": "At about 6:30 am, the Japan Coast Guard sees the Chinese research ship Hai Ke 001 lowering a pipe-like object into the sea inside Japan's exclusive economic zone, about 140 miles north-northeast of Taisho Island in the Senkakus. After a radio warning to stop, the ship sails away and crosses the Japan-China median line by about 1:20 pm.",
+        "sources": [
+            "https://maritime-executive.com/article/china-s-research-vessels-are-drawing-attention-in-neighbors-waters",
+            "https://www.newsweek.com/china-research-ship-japan-east-china-sea-senkaku-diaoyu-islands-dispute-2070767"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian says on 12 May: \"The Diaoyu Islands are China's inherent territory. The activities of China's oceanographic research vessels in the relevant waters are entirely within the scope of China's sovereign rights.\"",
+            "source": "https://www.newsweek.com/china-research-ship-japan-east-china-sea-senkaku-diaoyu-islands-dispute-2070767"
+        },
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "840d0c8b",
+        "date": "2025-05-26",
+        "title": "Chinese survey ship extends a wire in Japan's zone near Okinotori",
+        "kind": "sea",
+        "place": "Okinotori",
+        "map": "https://www.google.com/maps/search/?api=1&query=Okinotorishima",
+        "text": "The Japan Coast Guard spots a Chinese maritime survey vessel extending what appears to be a wire into Japan's exclusive economic zone 270 km east of Okinotori. The coast guard orders the activity to stop, Japan protests through diplomatic channels, and the vessel leaves the zone at about 10:45 p.m.",
+        "topics": ["japan-protest", "survey"],
+        "sources": ["https://www.taipeitimes.com/News/world/archives/2025/05/28/2003837644"],
+        "china": {
+            "text": "China says Japan's claim is invalid because Okinotori is rocks, not an island, so it cannot support an exclusive economic zone.",
+            "source": "https://www.taipeitimes.com/News/world/archives/2025/05/28/2003837644"
+        },
+        "minor": true
+    },
+    {
+        "id": "63338e0f",
+        "date": "2025-06-07",
+        "title": "Chinese J-15 fighters chase a Japanese patrol plane",
+        "kind": "air",
+        "place": "Pacific Ocean",
+        "text": "A Chinese J-15 fighter from the carrier Shandong chases a Japanese P-3C patrol plane for about 40 minutes and comes within 45 metres. The next day a J-15 chases a P-3C for 80 minutes and crosses 900 metres in front of it. Japan's defense ministry says such approaches could cause an accidental collision, and Japan voices serious concern to China.",
+        "topics": ["close-approach", "japan-protest"],
+        "sources": [
+            "https://www.aljazeera.com/news/2025/6/12/japan-protests-to-china-after-dangerous-moves-by-warplanes-over-pacific"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian says \"China's activities in the relevant maritime and airspace are fully in compliance with international law and international practices\", and that Japan's close-in reconnaissance is the root cause of security risks.",
+            "source": "https://www.navalnews.com/naval-news/2025/06/chinese-j-15-fighter-jet-flies-close-to-japanese-p-3c-mpa/"
+        }
+    },
+    {
+        "id": "405b1485",
+        "date": "2025-06-07",
+        "title": "Two Chinese carriers in the Pacific at once for the first time",
+        "kind": "sea",
+        "place": "Pacific, near Minamitorishima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Minamitorishima",
+        "text": "China's two carriers, the Liaoning and the Shandong, operate in the Pacific at the same time for the first time, both near remote southern Japanese islands. Japan says the Liaoning sails inside its exclusive economic zone near Minamitorishima. Defence minister Gen Nakatani says Japan will keep monitoring and has engaged with Beijing.",
+        "sources": [
+            "https://www.deccanherald.com/amp/story/world%2Ftwo-chinese-aircraft-carriers-seen-in-pacific-for-first-time-japan-says-3578760"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian says China's activities are consistent with international law and practice, that \"China has always pursued a defensive national defence policy\", and that it hopes Japan \"will look at the matter objectively and rationally\".",
+            "source": "https://www.deccanherald.com/amp/story/world%2Ftwo-chinese-aircraft-carriers-seen-in-pacific-for-first-time-japan-says-3578760"
+        },
+        "topics": ["carrier-move"]
+    },
+    {
+        "id": "c194c78e",
+        "date": "2025-06-24",
+        "title": "Japan protests a new Chinese structure in the East China Sea",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan says China has begun building a new structure in the disputed East China Sea, where the two countries have not yet set their maritime boundary, and that it has lodged a protest.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.yahoo.com/news/japan-protests-against-chinese-structure-113001279.html",
+            "https://www.oedigital.com/news/527273-japan-protests-china-s-new-oil-and-gas-construction-activities-in-east-china-sea"
+        ],
+        "minor": true,
+        "china": {
+            "text": "Foreign ministry spokesperson Guo Jiakun says China's oil and gas development in the East China Sea is in undisputed waters under Chinese jurisdiction and that \"China does not accept Japan's groundless accusations\".",
+            "source": "https://www.yahoo.com/news/japan-protests-against-chinese-structure-113001279.html"
+        }
+    },
+    {
+        "id": "a6cbcbb5",
+        "date": "2025-07-09",
+        "title": "Chinese fighter-bombers fly close to a Japanese intelligence plane",
+        "kind": "air",
+        "place": "East China Sea",
+        "text": "A Chinese JH-7 fighter-bomber flies within about 30 metres horizontally and 60 metres vertically of a Japanese YS-11EB intelligence aircraft over the East China Sea for about 15 minutes. The next day another JH-7 repeats the approach, at about 60 metres horizontally and 30 metres vertically. Japan's vice foreign minister Takehiro Funakoshi expresses serious concern to China's ambassador Wu Jianghao.",
+        "topics": ["close-approach", "japan-protest"],
+        "sources": [
+            "https://news.usni.org/2025/07/11/japan-complains-to-ambassador-over-chinese-fighter-incident"
+        ]
+    },
+    {
+        "id": "18df9be0",
+        "date": "2025-07-16",
+        "title": "Beijing court jails Astellas employee for espionage",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "Japan's embassy says a Beijing court has sentenced a Japanese employee of Astellas Pharma to three and a half years in prison for espionage. He was detained in March 2023 and formally arrested in October 2023. The embassy urges China to release him early.",
+        "people": {
+            "detained": 1
+        },
+        "sources": [
+            "https://www.aljazeera.com/news/2025/7/16/china-jails-japanese-businessman-for-espionage-embassy-says"
+        ],
+        "note": {
+            "text": "On 7 November 2026 Kyodo and the Yomiuri report, citing sources, that he is to be released in mid-December and returned to Japan.",
+            "source": "https://www.nst.com.my/world/world/2026/11/1573283/japanese-astellas-employee-imprisoned-china-set-december-release"
+        }
+    },
+    {
+        "id": "b7565287",
+        "date": "2025-07-31",
+        "title": "Japanese national attacked in Suzhou; reports censored",
+        "kind": "diplomacy",
+        "place": "Suzhou",
+        "map": "https://www.google.com/maps/search/?api=1&query=Suzhou",
+        "text": "An unknown attacker strikes a Japanese national walking with a child, with what appears to be a rock, in a Suzhou subway station, Japan's embassy says. China's foreign ministry says the suspect has been caught and the victim's life is not in danger. Media reports of the attack are censored on WeChat, according to AFP.",
+        "people": {
+            "injured": 1
+        },
+        "topics": ["attack-on-japanese"],
+        "sources": [
+            "https://hongkongfp.com/2025/08/01/attacker-wounds-japanese-national-in-china-with-rock-tokyo-embassy-says/",
+            "https://megalodon.jp/2026-1212-0226-51/https://hongkongfp.com:443/2025/08/01/attacker-wounds-japanese-national-in-china-with-rock-tokyo-embassy-says/",
+            "https://www.sinodaily.com/afp/250801111428.krleihre.html"
+        ],
+        "china": {
+            "text": "The foreign ministry says \"China will continue to take effective steps, to protect the safety of foreigners in China\".",
+            "source": "https://www.sinodaily.com/afp/250801111428.krleihre.html"
+        }
+    },
+    {
+        "id": "8e8bfe35",
+        "date": "2025-08-06",
+        "title": "Chinese research ship lowers a wire northwest of Kume Island",
+        "kind": "sea",
+        "place": "Northwest of Kume Island, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Kume%20Island",
+        "text": "At about 3:45 pm, the Japan Coast Guard sees a Chinese research ship lowering a wire-like object into the sea inside Japan's exclusive economic zone, about 257 km northwest of Kume Island, and a coast guard plane radios it to stop. The same day a Japanese foreign ministry division director protests to China that the survey is in an area different from the one notified in advance, calling it unacceptable and extremely regrettable. It is the third such case in Japan's zone in 2025, after 11 and 26 May.",
+        "topics": ["japan-protest", "survey"],
+        "sources": ["https://www.nikkei.com/article/DGXZQOJC074TH0X00C25A8000000/"],
+        "minor": true
+    },
+    {
+        "id": "58b939d2",
+        "date": "2025-08-25",
+        "title": "Japan protests a new Chinese gas structure west of the median line",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan's foreign ministry says China is building a new structure in waters west of the median line, which Japan calls unilateral development of gas fields in disputed waters. Masaaki Kanai, a director-general at the ministry, lodges a strong protest with the deputy chief of mission at the Chinese embassy.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.aljazeera.com/economy/2025/8/26/japan-lodges-protest-with-china-over-installation-in-east-china-sea"
+        ],
+        "china": {
+            "text": "Beijing has previously said its exploration takes place in \"undisputed waters under China's jurisdiction\". China's foreign ministry did not immediately respond to Japan's protest.",
+            "source": "https://www.aljazeera.com/economy/2025/8/26/japan-lodges-protest-with-china-over-installation-in-east-china-sea"
+        },
+        "minor": true
+    },
+    {
+        "id": "fc1c2f33",
+        "date": "2025-09-28",
+        "title": "Xiang Yang Hong 22 surveys Japan's zone off Amami Oshima",
+        "kind": "sea",
+        "place": "West of Amami Oshima, Kagoshima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Amami%20Oshima",
+        "text": "Early in the morning, the Japan Coast Guard finds the Chinese ship Xiang Yang Hong 22 extending a wire-like object into the sea inside Japan's exclusive economic zone, about 379 km west of Amami Oshima. The ship leaves westward about three hours later. Chief Cabinet Secretary Yoshimasa Hayashi says Japan protested to China that marine scientific research in the zone without Japan's consent \"was unacceptable\". The ship comes back, and by 4 October Japan has seen it in the zone five times, the last time about 420 km west of the island.",
+        "topics": ["japan-protest", "survey"],
+        "sources": [
+            "https://www.yahoo.com/news/articles/japan-protests-chinas-ocean-research-074322632.html",
+            "https://english.adnkronos.com/2025/10/05/chinese-survey-ship-spotted-within-japan-eez-for-5th-time/"
+        ]
+    },
+    {
+        "id": "790821fd",
+        "date": "2025-10-13",
+        "title": "Xiang Yang Hong 22 back at work in Japan's zone",
+        "kind": "sea",
+        "place": "West of Amami Oshima, Kagoshima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Amami%20Oshima",
+        "text": "At about 6:50 am, the Japan Coast Guard sees the Chinese survey ship Xiang Yang Hong 22 extending a pipe-like object into the sea inside Japan's exclusive economic zone, about 385 km west of Amami Oshima, and warns it to stop. The ship is still in the zone at 6 pm. It has been seen working in the zone off the island again and again since late September.",
+        "sources": [
+            "https://english.adnkronos.com/2025/10/13/china-survey-ship-spotted-in-japan-eez-off-amami-oshima/",
+            "https://web.archive.org/web/20251112230455/https://www.japantimes.co.jp/news/2025/10/14/japan/china-survey-ship-eez/"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "216afc4b",
+        "date": "2025-10-14",
+        "title": "Chinese research ship extends a wire west of Tokunoshima",
+        "kind": "sea",
+        "place": "West of Tokunoshima, Kagoshima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Tokunoshima",
+        "text": "At about 7 pm, the Japan Coast Guard sees a Chinese research ship extending a wire-like object into the sea inside Japan's exclusive economic zone, about 215 km west of Tokunoshima, and demands that it stop. The ship is believed to have pulled the wire back in, but is still in the zone the next morning. On 15 October Chief Cabinet Secretary Yoshimasa Hayashi says Japan has protested through diplomatic channels, after a Chinese ship was seen lowering what looked like a cable into the sea since 28 September.",
+        "topics": ["japan-protest", "survey"],
+        "sources": [
+            "https://english.adnkronos.com/2025/10/15/chinese-ship-spotted-in-japans-eez-off-tokunoshima/",
+            "https://english.adnkronos.com/2025/10/15/japan-protests-chinese-maritime-survey-in-eez/"
+        ],
+        "minor": true
+    },
+    {
+        "id": "86f1dfc3",
+        "date": "2025-11",
+        "title": "China moves to cut flights, tours and trips to Japan",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China's government tells its airlines to cut flights to Japan through March 2026, Bloomberg reports, citing people familiar with the matter. China's Ministry of Culture and Tourism tells some travel companies to cut Japan visa applications to 60% of earlier levels or less and to cancel group tours, the Yomiuri reports, citing industry sources; Jiji reports that officials checked one state-owned agency's outlet and threatened penalties. State-owned firms tell staff to call off trips to Japan, the South China Morning Post reports.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://sg.finance.yahoo.com/news/china-asks-airlines-extend-japan-233618604.html",
+            "https://japannews.yomiuri.co.jp/politics/politics-government/20251231-301621/",
+            "https://web.archive.org/web/20251227000653/https://www.japantimes.co.jp/news/2025/12/27/japan/china-curbs-group-tours-japan/",
+            "https://www.business-standard.com/world-news/japan-china-diplomatic-tension-travel-advisory-sanae-takaichi-taiwan-strait-125112000239_1.html"
+        ]
+    },
+    {
+        "id": "040cae9a",
+        "date": "2025-11",
+        "title": "Global Times questions sovereignty over the Ryukyu Islands",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's state-run Global Times runs an opinion piece calling for more study of the Ryukyu Islands, saying \"historical and legal disputes over the sovereignty\" of the islands \"have never ceased\". Asked about it on 1 December, Chief Cabinet Secretary Minoru Kihara says there is no need to comment, \"as there is no doubt Okinawa is our nation's territory\".",
+        "sources": [
+            "https://www.tokyoweekender.com/japan-life/news-and-opinion/japan-dismisses-china-claims-over-okinawa-ryukyu-islands/"
+        ]
+    },
+    {
+        "id": "829bfb1f",
+        "date": "2025-11-08",
+        "title": "Chinese consul general in Osaka posts \"cut off that dirty neck\"",
+        "kind": "diplomacy",
+        "place": "Osaka",
+        "map": "https://www.google.com/maps/search/?api=1&query=Osaka",
+        "text": "China's consul general in Osaka, Xue Jian, quotes an Asahi Shimbun post on Prime Minister Takaichi's Taiwan remarks and writes on X, in Japanese: \"We have no choice but to cut off that dirty neck that has lunged at us without a moment's hesitation. Are you ready?\" The post is later deleted.",
+        "sources": [
+            "https://www.malaymail.com/news/world/2025/11/10/tokyo-lodges-protest-after-chinese-envoys-post-seen-as-threat-to-japans-pm/197864"
+        ],
+        "posts": [
+            "https://web.archive.org/web/20251108144022/https://twitter.com/xuejianosaka/status/1987168322170052963"
+        ],
+        "quote": {
+            "text": "勝手に突っ込んできたその汚い首は一瞬の躊躇もなく斬ってやるしかない。覚悟が出来ているのか。😡",
+            "lang": "ja",
+            "by": "薛剑XueJian (@xuejianosaka), 2025-11-08 23:40 JST",
+            "accounts": ["https://x.com/xuejianosaka"]
+        },
+        "note": {
+            "text": "Xue Jian leaves Japan at the end of his term on 30 November 2026, writing on X: \"Goodbye, Osaka. Goodbye, Japan.\" Jiji reports, citing informed sources, that his return had been due in 2025 and was put off after the backlash in Japan.",
+            "source": "https://www.nippon.com/en/articles/-/58191"
+        },
+        "image": {
+            "file": "Sanae_Takaichi_20251021.jpg",
+            "alt": "Prime Minister Sanae Takaichi.",
+            "credit": "Cabinet Public Relations Office",
+            "license": "CC BY 4.0"
+        },
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "4a131c40",
+        "date": "2025-11-13",
+        "title": "China summons Japan's ambassador over Takaichi's Taiwan remarks",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's deputy foreign minister Sun Weidong summons Japan's ambassador Kenji Kanasugi to protest Prime Minister Takaichi's Taiwan remarks. Kanasugi rejects the Chinese argument and protests consul general Xue Jian's post.",
+        "sources": [
+            "https://www.malaymail.com/news/world/2025/11/14/beijing-condemns-japanese-pms-taiwan-comments-summons-ambassador/198291",
+            "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesman Lin Jian says Beijing \"will by no means tolerate\" Takaichi's remarks, which it calls erroneous, and that Japan \"must correct its wrongdoing at once and retract the unjustified remarks\".",
+            "source": "https://www.malaymail.com/news/world/2025/11/14/beijing-condemns-japanese-pms-taiwan-comments-summons-ambassador/198291"
+        },
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "03ac3203",
+        "date": "2025-11-14",
+        "title": "China tells its citizens to avoid travel to Japan",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China tells its citizens to avoid travel to Japan.",
+        "sources": [
+            "https://www.aljazeera.com/news/2025/11/15/china-issues-travel-warning-for-japan-over-threats-to-intervene-in-taiwan"
+        ],
+        "posts": [
+            "https://x.com/ChnEmbassy_jp/status/1990686912206794906",
+            "https://ghostarchive.org/archive/lRcP9"
+        ],
+        "image": {
+            "file": "Embassy_of_the_People's_Republic_of_China_in_Japan.jpg",
+            "alt": "The Chinese embassy in Tokyo.",
+            "credit": "Nissy-KITAQ",
+            "license": "CC BY-SA 3.0"
+        },
+        "china": {
+            "text": "The Chinese embassy's advisory says Japanese leaders \"have made blatantly provocative remarks regarding Taiwan\", which is \"severely damaging the atmosphere for people-to-people exchanges\", and that there are \"significant risks to the personal safety and lives of Chinese citizens in Japan\".",
+            "source": "https://www.aljazeera.com/news/2025/11/15/china-issues-travel-warning-for-japan-over-threats-to-intervene-in-taiwan"
+        },
+        "context": {
+            "text": "A day earlier, China summoned Japan's ambassador over Takaichi's Taiwan remarks.",
+            "source": "https://www.malaymail.com/news/world/2025/11/14/beijing-condemns-japanese-pms-taiwan-comments-summons-ambassador/198291"
+        }
+    },
+    {
+        "id": "65eb36da",
+        "date": "2025-11-14",
+        "title": "Japan summons China's ambassador over the consul's post",
+        "kind": "diplomacy",
+        "place": "Tokyo",
+        "text": "Japan's vice foreign minister Takehiro Funakoshi summons China's ambassador Wu Jianghao to protest consul general Xue Jian's post.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.nbcnews.com/world/asia/china-japan-feud-takaichi-taiwan-attack-ambassador-summoned-rcna243877",
+            "https://www.aa.com.tr/en/asia-pacific/japan-summons-chinese-envoy-over-diplomat-s-inappropriate-remarks/3744511",
+            "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        ],
+        "china": {
+            "text": "China says ambassador Wu Jianghao himself \"summoned Japan's Vice Minister for Foreign Affairs, Takehiro Funakoshi, to lodge solemn representations\" and criticized Prime Minister Takaichi for not retracting her remarks.",
+            "source": "https://www.nbcnews.com/world/asia/china-japan-feud-takaichi-taiwan-attack-ambassador-summoned-rcna243877"
+        },
+        "minor": true
+    },
+    {
+        "id": "a1accdcc",
+        "date": "2025-11-14",
+        "title": "China's defense ministry warns Japan of a \"crushing defeat\"",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's defense ministry spokesperson Jiang Bin says that if Japan \"dare to take a risk, or even use force to interfere in the Taiwan question, it will only suffer a crushing defeat against the steel-willed People's Liberation Army and pay a heavy price\".",
+        "sources": [
+            "https://www.news24.com/world/china-military-warns-japan-of-crushing-defeat-if-it-intervenes-in-taiwan-conflict-20251114-0850"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could amount to a \"survival-threatening situation\" for Japan.",
+            "source": "https://www.news24.com/world/china-military-warns-japan-of-crushing-defeat-if-it-intervenes-in-taiwan-conflict-20251114-0850"
+        }
+    },
+    {
+        "id": "1a107c6c",
+        "date": "2025-11-16",
+        "title": "China tells students in Japan to watch their safety",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's education ministry tells Chinese students in Japan, or planning to go, to watch the local security situation closely.",
+        "sources": ["https://www.koreaherald.com/article/10617047"],
+        "image": {
+            "file": "Ministry_of_Education_of_China_(20221020141115).jpg",
+            "alt": "China's education ministry in Beijing.",
+            "credit": "N509FZ",
+            "license": "CC BY-SA 4.0"
+        },
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "minor": true,
+        "china": {
+            "text": "The foreign ministry says Takaichi's \"brazenly provocative remarks concerning Taiwan\" have undermined the atmosphere for exchanges and pose major risks to the safety of Chinese citizens in Japan.",
+            "source": "https://www.koreaherald.com/article/10617047"
+        }
+    },
+    {
+        "id": "18505e63",
+        "date": "2025-11-16",
+        "title": "China Coast Guard announces a patrol in Senkaku waters",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "China's Coast Guard says its vessel 1307 formation \"conducted patrols within the territorial waters of the Diaoyu Islands\", the Chinese name for the Senkaku Islands, calling it a lawful patrol to uphold its rights.",
+        "topics": ["senkaku-entry"],
+        "sources": [
+            "https://www.aljazeera.com/news/2025/11/16/chinese-coast-guard-vessels-sail-through-japan-administered-senkaku-islands"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "minor": true
+    },
+    {
+        "id": "b0a99d89",
+        "date": "2025-11-17",
+        "title": "Chinese consulate cancels a friendship conference in Hiroshima",
+        "kind": "diplomacy",
+        "place": "Hiroshima",
+        "text": "China's consulate general in Osaka cancels the West Japan China-Japan Friendship Exchange Conference it planned for 21 November in Hiroshima, telling Hiroshima Prefecture it decided \"in view of the current situation\".",
+        "topics": ["cancellation"],
+        "minor": true,
+        "sources": [
+            "https://www.koreapost.com/news/articleView.html?idxno=46793",
+            "https://mainichi.jp/articles/20251117/k00/00m/040/261000c"
+        ]
+    },
+    {
+        "id": "c1d5b907",
+        "date": "2025-11-18",
+        "title": "Japanese film releases halted in China",
+        "kind": "culture",
+        "place": "China",
+        "text": "Chinese distributors postpone the releases of the Japanese films Crayon Shin-chan and Cells at Work!, citing audience sentiment, and state broadcaster CCTV says importers and distributors chose to heed the market's response. Bloomberg later reports that the China Film Administration has frozen approvals of new Japanese films and postponed at least six approved titles indefinitely.",
+        "topics": ["cancellation"],
+        "sources": [
+            "https://www.freemalaysiatoday.com/category/world/2025/11/18/china-suspends-japanese-film-releases-as-diplomatic-crisis-deepens",
+            "https://www.thestar.com.my/business/business-news/2025/11/27/diplomatic-spat-clouds-anime-boom-in-china"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "china": {
+            "text": "Foreign ministry spokesperson Mao Ning, asked about the pulled Japanese films and concerts, does not describe the restrictions and says Takaichi's \"erroneous\" remarks on Taiwan \"deeply hurt the feelings of the Chinese people and worsened the atmosphere for China-Japanese exchanges\".",
+            "source": "https://www.cnn.com/2025/12/02/china/china-japan-diplomatic-row-culture-intl-hnk-dst"
+        }
+    },
+    {
+        "id": "9e5b5ff0",
+        "date": "2025-11-19",
+        "title": "China suspends Japanese seafood imports again",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China suspends Japanese seafood imports again.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://www.aljazeera.com/news/2025/11/19/china-to-suspend-imports-of-japanese-seafood-amid-diplomatic-row-reports"
+        ],
+        "image": {
+            "file": "Hokkaido_hotatekai_nigiri.jpg",
+            "alt": "Hokkaido scallop sushi.",
+            "credit": "RightCowLeftCoast",
+            "license": "CC BY-SA 4.0"
+        },
+        "china": {
+            "text": "Kyodo, citing unnamed sources, reports that China told Japan the suspension was needed for further monitoring of the Fukushima water released into the Pacific. The article quotes no Chinese official on the suspension.",
+            "source": "https://www.aljazeera.com/news/2025/11/19/china-to-suspend-imports-of-japanese-seafood-amid-diplomatic-row-reports"
+        },
+        "context": {
+            "text": "China first banned all Japanese seafood imports on 24 August 2023, after Japan began releasing treated water from the Fukushima plant.",
+            "source": "https://www.cnbc.com/2023/08/24/fukushima-nuclear-plant-china-suspends-all-aquatic-imports-from-japan.html"
+        }
+    },
+    {
+        "id": "eb15fdd3",
+        "date": "2025-11-19",
+        "title": "China's spy agency says it cracked Japanese espionage cases",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's Ministry of State Security says in a social media article that it has \"cracked a series of espionage cases involving Japanese intelligence agencies infiltrating and stealing secrets from China\".",
+        "sources": [
+            "https://www.scmp.com/news/china/politics/article/3333425/china-solves-japanese-spy-cases-vows-counter-intelligence-crackdown"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "41f57961",
+        "date": "2025-11-20",
+        "title": "Police stop a Japanese jazz show in Beijing",
+        "kind": "culture",
+        "place": "Beijing",
+        "text": "Plain-clothes police walk into a Beijing club during jazz bassist Yoshio Suzuki's band's sound check and cancel the show. Reuters reports, citing a concert promoter, that authorities warned venues across China that concerts with Japanese musicians for the rest of 2025 may be cancelled.",
+        "topics": ["cancellation"],
+        "sources": [
+            "https://www.cnbc.com/2025/11/21/china-is-abruptly-canceling-japanese-music-concerts-as-tensions-simmer.html",
+            "https://www.investing.com/news/world-news/china-scraps-concerts-with-japanese-musicians-as-diplomatic-tensions-mount-4372134",
+            "https://www.bangkokpost.com/life/arts-and-entertainment/3141883/china-scraps-concerts-with-japanese-musicians-as-diplomatic-tensions-mount"
+        ],
+        "posts": [
+            "https://x.com/MondoTamaya/status/1991490253572780204",
+            "https://ghostarchive.org/archive/3eiy3",
+            "https://x.com/MondoTamaya/status/1991491017254772781",
+            "https://ghostarchive.org/archive/wxbIQ"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "china": {
+            "text": "Foreign ministry spokesperson Mao Ning, asked about the pulled Japanese films and concerts, does not describe the restrictions and says Takaichi's \"erroneous\" remarks on Taiwan \"deeply hurt the feelings of the Chinese people and worsened the atmosphere for China-Japanese exchanges\".",
+            "source": "https://www.cnn.com/2025/12/02/china/china-japan-diplomatic-row-culture-intl-hnk-dst"
+        }
+    },
+    {
+        "id": "a26a8ba1",
+        "date": "2025-11-21",
+        "title": "China tells the UN that Japanese intervention would be aggression",
+        "kind": "diplomacy",
+        "place": "New York",
+        "map": "https://www.google.com/maps/search/?api=1&query=New%20York",
+        "text": "On Friday in New York, China's UN ambassador Fu Cong sends the UN Secretary-General a letter saying that if Japan dares to attempt an armed intervention in the cross-Strait situation, \"it would be an act of aggression\", and that China \"will resolutely exercise its right of self-defence\".",
+        "sources": [
+            "https://www.euronews.com/2025/11/24/japan-crossed-a-red-line-with-taiwan-military-intervention-comments-says-chinese-foreign-m",
+            "https://www.gmanetwork.com/news/topstories/world/967465/japan-fires-back-at-unsubstantiated-chinese-letter-to-un/story/"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "note": {
+            "text": "On Monday 24 November Japan's UN ambassador Kazuyuki Yamazaki replies in a letter calling China's claims \"inconsistent with the facts and unsubstantiated\".",
+            "source": "https://www.gmanetwork.com/news/topstories/world/967465/japan-fires-back-at-unsubstantiated-chinese-letter-to-un/story/"
+        }
+    },
+    {
+        "id": "f84e5950",
+        "date": "2025-11-21",
+        "title": "Chinese embassy cites UN enemy state clauses against Japan",
+        "kind": "diplomacy",
+        "place": "Tokyo",
+        "text": "China's embassy in Japan posts on X that under the UN Charter's enemy state clauses, if former enemy states including Japan take aggressive steps again, founding UN members including China \"shall have the right to take … enforcement actions without prior authorization from the UN Security Council\".",
+        "sources": ["https://japannews.yomiuri.co.jp/politics/defense-security/20251124-294549/"],
+        "note": {
+            "text": "On 23 November Japan's foreign ministry replies that the clauses are obsolete, under a 1995 UN General Assembly resolution that China voted for.",
+            "source": "https://japannews.yomiuri.co.jp/politics/defense-security/20251124-294549/"
+        }
+    },
+    {
+        "id": "17d9f41c",
+        "date": "2025-11-22",
+        "title": "People's Daily runs its fourth commentary on Takaichi in nine days",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "People's Daily, the Communist Party's main newspaper, runs its fourth \"Zhong Sheng\" commentary on Prime Minister Takaichi in nine days, saying her Taiwan comments were driven by \"selfish political ambitions\" and warning that she is leading Japan to its \"demise\".",
+        "sources": [
+            "https://www.scmp.com/news/china/diplomacy/article/3333792/chinas-peoples-daily-goes-anti-takaichi-overdrive-warning-japans-demise"
+        ]
+    },
+    {
+        "id": "1c75b760",
+        "date": "2025-11-27",
+        "title": "Japanese guests and media barred from Zhuhai air show",
+        "kind": "trade",
+        "place": "Zhuhai",
+        "map": "https://www.google.com/maps/search/?api=1&query=Zhuhai",
+        "text": "Japanese guests and media are barred from the Aero Asia show at the Zhuhai International Airshow Center, which Messe Frankfurt organizes with the Zhuhai local government. A Kyodo News reporter is told his press pass \"has been invalidated\", and an organizers' representative says \"higher-ups gave instructions to deny entry\", citing political and diplomatic reasons.",
+        "sources": [
+            "https://www.straitstimes.com/asia/east-asia/japanese-media-banned-from-china-air-show-as-tensions-flare",
+            "https://web.archive.org/web/20251126223830/https://japantoday.com/category/business/update1-japan-guests-reporters-denied-entry-into-china-air-show-amid-row",
+            "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "bcffe10e",
+        "date": "2025-11-29",
+        "title": "Ayumi Hamasaki's Shanghai concert canceled at China's request",
+        "kind": "culture",
+        "place": "Shanghai",
+        "map": "https://www.google.com/maps/search/?api=1&query=Shanghai",
+        "text": "Ayumi Hamasaki's Shanghai concert is canceled a day before, after China suddenly asks for the cancellation that morning, according to people familiar with the matter cited by Jiji. She performs the whole show to an empty arena.",
+        "topics": ["cancellation"],
+        "sources": [
+            "https://web.archive.org/web/20251220220415/https://www.japantimes.co.jp/news/2025/11/29/japan/shanghai-japan-anime-event-cancel/",
+            "https://www.thestar.com.my/lifestyle/entertainment/2025/12/01/japanese-singer-ayumi-hamasaki-performs-in-empty-shanghai-venue-after-concert-abruptly-axed"
+        ],
+        "posts": [
+            "https://www.instagram.com/p/DRrv4Wxk5sJ/",
+            "https://ghostarchive.org/archive/pb9q2"
+        ],
+        "image": {
+            "file": "Ayumi_Hamasaki_performing_in_2025.jpg",
+            "alt": "Ayumi Hamasaki performing in 2025.",
+            "credit": "Jelioi",
+            "license": "CC0"
+        },
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "china": {
+            "text": "Foreign ministry spokesperson Mao Ning, asked about the pulled Japanese films and concerts, does not describe the restrictions and says Takaichi's \"erroneous\" remarks on Taiwan \"deeply hurt the feelings of the Chinese people and worsened the atmosphere for China-Japanese exchanges\".",
+            "source": "https://www.cnn.com/2025/12/02/china/china-japan-diplomatic-row-culture-intl-hnk-dst"
+        }
+    },
+    {
+        "id": "9a696c3f",
+        "date": "2025-12",
+        "title": "Hong Kong pulls three Japanese films from a program",
+        "kind": "culture",
+        "place": "Hong Kong",
+        "text": "Hong Kong's Leisure and Cultural Services Department pulls three Japanese films, Kamome Diner, Tampopo and An, from its film program Food for Thought – A Cinematic Feast, citing \"programme adjustments\".",
+        "topics": ["cancellation"],
+        "sources": [
+            "https://www.screendaily.com/news/japanese-film-screenings-cancelled-in-hong-kong-amid-china-japan-dispute/5211773.article"
+        ]
+    },
+    {
+        "id": "b205ca1f",
+        "date": "2025-12-02",
+        "title": "Chinese coast guard ships enter Senkaku waters, approach fishing boat",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "Two Chinese coast guard ships enter Japan's territorial waters around the Senkaku Islands and sail toward a Japanese fishing boat. The Japan Coast Guard demands that they leave, and they leave a few hours later. China's coast guard says its vessels \"took necessary control measures\" to drive away a Japanese fishing vessel that it says entered China's territorial waters.",
+        "sources": [
+            "https://www.koreatimes.co.kr/world/20251202/china-japan-in-fresh-incident-around-disputed-islands"
+        ],
+        "china": {
+            "text": "China Coast Guard spokesman Liu Dejun says a Japanese fishing vessel \"illegally entered China's territorial waters\", that Chinese ships \"took necessary control measures and made warnings to drive it away\", and that the coast guard \"will continue to conduct rights protection and law enforcement activities\" there.",
+            "source": "https://www.koreatimes.co.kr/world/20251202/china-japan-in-fresh-incident-around-disputed-islands"
+        }
+    },
+    {
+        "id": "ed625929",
+        "date": "2025-12-06",
+        "title": "Chinese fighters lock radar on Japanese F-15s",
+        "kind": "air",
+        "place": "Off Okinawa",
+        "text": "Chinese J-15 fighters from the carrier Liaoning lock radar on Japanese F-15 fighters twice, once for about 30 minutes.",
+        "topics": ["close-approach"],
+        "sources": [
+            "https://www.nbcnews.com/world/china/japan-australia-urge-calm-chinese-radar-jets-rcna247812",
+            "https://thedefensepost.com/2025/12/07/chinese-jets-japan-fighters/",
+            "https://www.mod.go.jp/en/article/2025/12/796844e8dee84568a27a33f842afdf165a2b7514.html"
+        ],
+        "posts": [
+            "https://x.com/ModJapan_jp/status/1997365855777341948",
+            "https://ghostarchive.org/archive/J2MTj"
+        ],
+        "image": {
+            "file": "Liaoning_(CV-16).jpg",
+            "alt": "The Chinese carrier Liaoning.",
+            "credit": "辽宁号航母123",
+            "license": "Public domain"
+        },
+        "china": {
+            "text": "The Chinese navy says it announced the flight training beforehand, accuses Japanese aircraft of \"harassment\", and tells Japan to \"immediately stop slandering and smearing\".",
+            "source": "https://www.nbcnews.com/world/china/japan-australia-urge-calm-chinese-radar-jets-rcna247812"
+        },
+        "context": {
+            "text": "Relations had soured since Takaichi's Taiwan remarks in November, and China had summoned Japan's ambassador.",
+            "source": "https://thedefensepost.com/2025/12/07/chinese-jets-japan-fighters/"
+        }
+    },
+    {
+        "id": "f12b3ccf",
+        "date": "2025-12-08",
+        "title": "Shanghai–Osaka ferry stops passenger service at Chinese request",
+        "kind": "trade",
+        "place": "Shanghai",
+        "text": "The operator of the Jian Zhen Hao ferry between Shanghai and Osaka and Kobe suspends passenger services after a request from the Chinese side, which told it that the safety of travel between the two countries could not be ensured.",
+        "topics": ["cancellation"],
+        "minor": true,
+        "sources": [
+            "https://web.archive.org/web/20251209052143/https://www.japantimes.co.jp/news/2025/12/09/japan/japan-china-ferry-halt/"
+        ]
+    },
+    {
+        "id": "7ca4a6d3",
+        "date": "2025-12-09",
+        "title": "Chinese and Russian bombers fly a joint patrol near Japan",
+        "kind": "air",
+        "place": "East China Sea",
+        "text": "Two Chinese H-6 bombers and two Russian Tu-95 bombers fly a joint patrol from the East China Sea into the Pacific off Shikoku, and Chinese J-16 fighters join them between Okinawa and Miyako Island. China calls it its 10th joint strategic air patrol with Russia. Japan scrambles fighters.",
+        "sources": [
+            "https://news.usni.org/2025/12/09/russian-chinese-bombers-fly-joint-patrol-near-japan-south-korea"
+        ],
+        "context": {
+            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "china": {
+            "text": "China's defense ministry says the patrol was carried out as part of \"the two militaries' annual cooperation plan\".",
+            "source": "https://web.archive.org/web/20251210021834/https://www.japantimes.co.jp/news/2025/12/10/japan/china-russia-joint-air-patrol/"
+        }
+    },
+    {
+        "id": "d1d8aa4f",
+        "date": "2025-12-15",
+        "title": "China sanctions former Japanese SDF chief Shigeru Iwasaki",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's foreign ministry puts sanctions on Shigeru Iwasaki, former chief of staff of Japan's Self-Defense Forces, over his post as an adviser to Taiwan's Cabinet: it freezes his assets in China, bars him from entering and bans Chinese groups and people from dealing with him. Chief Cabinet Secretary Minoru Kihara calls it regrettable, saying the measures \"appear intended to intimidate views or positions different from its own\".",
+        "sources": [
+            "https://www.straitstimes.com/asia/east-asia/china-sanctions-japanese-retired-general-over-taiwan-links"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Guo Jiakun calls Iwasaki's post \"a blatant interference in China's internal affairs\".",
+            "source": "https://www.straitstimes.com/asia/east-asia/china-sanctions-japanese-retired-general-over-taiwan-links"
+        }
+    },
+    {
+        "id": "c8c70e78",
+        "date": "2026-01-06",
+        "title": "China bans dual-use exports to Japan",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China's commerce ministry bans exports of dual-use items with military applications to Japan, citing Japan's statements on Taiwan. Japan's foreign ministry protests: Masaaki Kanai tells the Chinese embassy's deputy chief of mission Shi Yong the ban is \"absolutely unacceptable\" and demands that it be withdrawn.",
+        "topics": ["trade-curb", "japan-protest"],
+        "sources": [
+            "https://www.aljazeera.com/news/2026/1/7/china-bans-export-of-dual-use-items-to-japan-amid-tensions-over-taiwan"
+        ],
+        "china": {
+            "text": "China's commerce ministry says the ban is to \"safeguard national security\" and covers items that could \"enhance Japan's military capabilities\". It ties the ban to Japan's \"erroneous\" and \"egregious\" statements on Taiwan.",
+            "source": "https://www.aljazeera.com/news/2026/1/7/china-bans-export-of-dual-use-items-to-japan-amid-tensions-over-taiwan"
+        },
+        "context": {
+            "text": "On 7 November 2025 Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "da392d9f",
+        "date": "2026-01-07",
+        "title": "China opens a dumping probe into Japanese dichlorosilane",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China's commerce ministry opens a dumping probe into dichlorosilane imports from Japan.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01",
+            "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        ],
+        "china": {
+            "text": "China's commerce ministry says a petition from Chinese producers meets the requirements for an anti-dumping case under Chinese regulations and WTO rules. The petition says Japanese import prices fell by 31 percent.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "minor": true
+    },
+    {
+        "id": "b22697ff",
+        "date": "2026-01-08",
+        "title": "China reported to restrict rare earth exports to Japan",
+        "kind": "trade",
+        "place": "China",
+        "text": "The Wall Street Journal reports that China has begun restricting exports of heavy rare earths and magnets that contain them to Japanese companies, citing two Chinese exporters. Reuters could not immediately confirm the report. China's commerce ministry says its ban on dual-use exports to Japan affects only military firms and that civilian users will not be affected.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://www.marketscreener.com/news/china-curbs-rare-earth-exports-to-japanese-companies-after-dual-use-ban-wsj-reports-ce7e59dddc8ef027",
+            "https://www.yahoo.com/news/articles/china-says-ban-exports-dual-092327832.html",
+            "https://asiatimes.com/2026/01/china-plays-rare-earth-card-on-japan-but-keeps-it-subtle/"
+        ],
+        "note": {
+            "text": "Chinese customs data show that exports of the rare earths dysprosium and terbium to Japan stayed at zero in May 2026.",
+            "source": "https://web.archive.org/web/20261121151340/https://www.japantimes.co.jp/business/2026/06/20/china-japan-mineral-exports-low/"
+        },
+        "context": {
+            "text": "On 7 November 2025 Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "china": {
+            "text": "The foreign ministry tells Reuters that \"China's commitment to maintaining the stability and security of global industrial and supply chains remains unchanged\".",
+            "source": "https://www.marketscreener.com/news/china-curbs-rare-earth-exports-to-japanese-companies-after-dual-use-ban-wsj-reports-ce7e59dddc8ef027"
+        }
+    },
+    {
+        "id": "9a75682e",
+        "date": "2026-01-08",
+        "title": "Japan protests the dual-use export ban to China's ambassador",
+        "kind": "diplomacy",
+        "place": "Tokyo",
+        "topics": ["japan-protest"],
+        "text": "Japan's vice foreign minister Takehiro Funakoshi protests the ban on dual-use exports to Japan's military users to China's ambassador Wu Jianghao and demands that it be withdrawn. Wu rejects the protest.",
+        "sources": [
+            "https://www.yahoo.com/news/articles/china-says-ban-exports-dual-092327832.html"
+        ],
+        "china": {
+            "text": "Commerce ministry spokesperson He Yadong says the ban covers military uses only and that halting Japan's \"re-militarisation and nuclear ambitions\" is \"entirely legitimate, justified and lawful\". Ambassador Wu Jianghao rejects Japan's representations, according to the Chinese embassy.",
+            "source": "https://www.yahoo.com/news/articles/china-says-ban-exports-dual-092327832.html"
+        },
+        "minor": true
+    },
+    {
+        "id": "8d4b0fe4",
+        "date": "2026-01-08",
+        "title": "Japan protests a Chinese drilling vessel in the East China Sea",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan protests China's mooring of a mobile drilling vessel on the Chinese side of the median line in the East China Sea. The Japan Coast Guard issued a navigation warning on 2 January. Chief Cabinet Secretary Minoru Kihara says the boundaries of the exclusive economic zone and continental shelf there are not settled, that it is \"deeply regrettable that China continues its unilateral development activities\", and that Japan has \"strongly protested to China through diplomatic channels\".",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.manilatimes.net/2026/01/09/world/asia-oceania/japan-protests-beijings-gas-drilling-in-east-china-sea/2255312",
+            "https://www.sinodaily.com/afp/260108085711.l7j8gz52.html"
+        ],
+        "minor": true,
+        "context": {
+            "text": "Days earlier China tightened controls on exports to Japan of items with possible military uses.",
+            "source": "https://www.manilatimes.net/2026/01/09/world/asia-oceania/japan-protests-beijings-gas-drilling-in-east-china-sea/2255312"
+        }
+    },
+    {
+        "id": "4c751cbd",
+        "date": "2026-01-16",
+        "title": "Japan protests a new Chinese structure in the East China Sea",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan's foreign ministry says it has confirmed moves by China to build a new structure on the Chinese side of the median line in the East China Sea, and calls it \"extremely regrettable\" that China advances unilateral development while the boundaries are not settled. Masaaki Kanai, head of the ministry's Asian and Oceanian Affairs Bureau, protests the same day to Shi Yong, deputy chief of mission at the Chinese embassy, and urges work on the 2008 joint development agreement.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://web.archive.org/web/20260117023555/https://www.japantimes.co.jp/news/2026/01/17/japan/china-east-china-sea-structure/"
+        ],
+        "minor": true
+    },
+    {
+        "id": "92b13ab0",
+        "date": "2026-01-26",
+        "title": "China warns citizens against Lunar New Year visits to Japan",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's foreign ministry warns Chinese citizens against visiting Japan during the Lunar New Year, saying public security in Japan has deteriorated with frequent criminal acts targeting Chinese citizens, and pointing to a series of earthquakes.",
+        "sources": [
+            "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/26/china-warns-citizens-against-japan-travel-during-the-lunar-new-year"
+        ]
+    },
+    {
+        "id": "8ac70f55",
+        "date": "2026-02",
+        "title": "Network tied to China targets Takaichi online",
+        "kind": "cyber",
+        "place": "Online",
+        "text": "The Foundation for Defense of Democracies, a Washington research group, says 35 X accounts and nine Tumblr channels attacked Prime Minister Takaichi around her 8 February election win, as part of a network of at least 327 accounts it ties to the Chinese operation known as Spamouflage. On 25 February OpenAI reports that it disrupted attempts in mid-October 2025 by a Chinese law enforcement official to plan a multi-stage information attack on her.",
+        "sources": [
+            "https://www.straitstimes.com/asia/east-asia/chinese-influence-operation-targets-japan-elections-trump-other-countries-us-foundation-says"
+        ],
+        "china": {
+            "text": "Liu Pengyu, spokesperson for China's embassy in Washington, calls the analysis \"groundless\" and says the Chinese government \"consistently opposes and combats the use of fake accounts\".",
+            "source": "https://www.straitstimes.com/asia/east-asia/chinese-influence-operation-targets-japan-elections-trump-other-countries-us-foundation-says"
+        }
+    },
+    {
+        "id": "27f3adce",
+        "date": "2026-02-24",
+        "title": "China bars 20 Japanese entities from dual-use items",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China's commerce ministry bars 20 Japanese entities from receiving dual-use items (Announcement No. 11 of 2026).",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://www.aljazeera.com/news/2026/2/25/tokyo-protests-as-china-blocks-dual-use-exports-to-20-japanese-companies"
+        ],
+        "image": {
+            "file": "Ministry_of_Commerce_of_China_(20210527180200).jpg",
+            "alt": "China's commerce ministry in Beijing.",
+            "credit": "N509FZ",
+            "license": "CC BY-SA 4.0"
+        },
+        "china": {
+            "text": "China's commerce ministry says the restrictions are necessary to \"safeguard national security and interests and fulfil international obligations such as non-proliferation\", and that the listed companies are involved in \"enhancing Japan's military strength\".",
+            "source": "https://www.aljazeera.com/news/2026/2/25/tokyo-protests-as-china-blocks-dual-use-exports-to-20-japanese-companies"
+        }
+    },
+    {
+        "id": "ca4c3833",
+        "date": "2026-03-30",
+        "title": "Chinese survey ship works for months near the Senkakus",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "At about 1:30 pm, the Japan Coast Guard sees the Chinese survey ship Xiang Yang Hong 22 about 69 km west-northwest of Uotsuri Island, inside Japan's exclusive economic zone, extending pipe-like equipment from both sides and wire-like equipment from its stern into the sea. A patrol ship radios that marine scientific research without Japan's consent is not permitted. The ship sails north on 2 April, and comes back to the area twice, for several days each time, until 8 May. On 28 June a Chinese survey ship is seen lowering a pipe-like object about 57 km west-southwest of Uotsuri Island and is told to stop; the coast guard says a Chinese survey ship leaves the zone on 30 June. A Kyodo News study of ship-tracking data finds it made five surveys in an area of about 66 km by 11 km, about 50 km west of the islands, from March to July.",
+        "sources": [
+            "https://www.rappler.com/world/asia-pacific/japan-flags-chinese-survey-ship-eez-march-31-2026/",
+            "https://www.stripes.com/theaters/asia_pacific/2026-04-29/china-research-vessel-japan-nansei-21522947.html",
+            "https://japannews.yomiuri.co.jp/world/asia-pacific/20260706-336728/",
+            "https://web.archive.org/web/20261012092714/https://mainichi.jp/english/articles/20260926/p2g/00m/0in/032000c",
+            "https://www.yamagata-np.jp/news_core/index_pr.php?kate=World&no=2026062801000922",
+            "https://www.sanin-chuo.co.jp/articles/-/1032852"
+        ],
+        "topics": ["survey"]
+    },
+    {
+        "id": "29dc85c6",
+        "date": "2026-03-30",
+        "title": "China sanctions Japanese lawmaker Keiji Furuya",
+        "kind": "diplomacy",
+        "place": "Beijing",
+        "text": "China's foreign ministry puts sanctions on Keiji Furuya, a Japanese lawmaker close to Prime Minister Takaichi who heads a Japan-Taiwan lawmakers' council: it bans him from entering China, Hong Kong and Macao and bars dealings with groups and people in China. Deputy Chief Cabinet Secretary Masanao Ozaki calls it \"absolutely unacceptable\" and demands that China withdraw it.",
+        "sources": [
+            "https://apnews.com/article/japan-china-taiwan-lawmaker-sanctioned-takaichi-dc6ad167ba0bf64a1ace8784961e56a9",
+            "https://web.archive.org/web/20260402005349/https://www.japantimes.co.jp/news/2026/03/30/japan/politics/china-bans-lawmaker-taiwan/"
+        ],
+        "china": {
+            "text": "China accuses Furuya of repeatedly visiting Taiwan and \"colluding with Taiwan independence separatist forces\".",
+            "source": "https://apnews.com/article/japan-china-taiwan-lawmaker-sanctioned-takaichi-dc6ad167ba0bf64a1ace8784961e56a9"
+        }
+    },
+    {
+        "id": "d7d2f739",
+        "date": "2026-04-15",
+        "title": "Chinese research ship Kexue stays two weeks off Ishigaki",
+        "kind": "sea",
+        "place": "North of Ishigaki, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Ishigaki%20Island",
+        "text": "At 12:30 pm, the Japan Coast Guard sees the Chinese research ship Kexue about 45 miles north of Ishigaki Island, inside Japan's exclusive economic zone. It extends wire-like objects from its sides and stern until 17 April, and stays until it sails west at 12:22 am on 29 April. The coast guard keeps radioing it that \"scientific oceanographic research without Japan's consent is unacceptable\". The Kexue belongs to the state-run Chinese Academy of Sciences' Institute of Oceanology.",
+        "sources": [
+            "https://www.stripes.com/theaters/asia_pacific/2026-04-29/china-research-vessel-japan-nansei-21522947.html"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "60f0a65e",
+        "date": "2026-04-18",
+        "title": "China sends forces after a Japanese destroyer's Taiwan Strait transit",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "A day after the Japanese destroyer Ikazuchi sails through the Taiwan Strait, China's Eastern Theater Command sends naval and air forces on joint readiness patrols in the East China Sea. On 19 April it announces that a task group led by the destroyer Baotou will pass between Amami Oshima and Yokoate Island to train in the western Pacific, the first time China has announced a transit of that waterway. Japan's Joint Staff Office says the Baotou and the frigate Huanggang pass there the same day.",
+        "sources": [
+            "https://www.spokesman.com/stories/2026/apr/19/china-deploys-warships-for-pacific-drills-as-japan/",
+            "https://news.usni.org/2026/04/28/russian-chinese-naval-warships-sail-through-japans-southwest-region-to-east-china-sea"
+        ],
+        "context": {
+            "text": "On 17 April a Japanese destroyer sailed through the Taiwan Strait; China's foreign ministry called it \"provocative\" and lodged a protest with Tokyo.",
+            "source": "https://www.spokesman.com/stories/2026/apr/19/china-deploys-warships-for-pacific-drills-as-japan/"
+        },
+        "china": {
+            "text": "The Eastern Theater Command calls the western Pacific training routine and not aimed at any country or target.",
+            "source": "https://www.spokesman.com/stories/2026/apr/19/china-deploys-warships-for-pacific-drills-as-japan/"
+        }
+    },
+    {
+        "id": "d1157bd7",
+        "date": "2026-04-18",
+        "title": "Chinese research ship extends wires off Kuba Island",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "At about 7 am, the Chinese research ship Xiang Yang Hong 18 extends wire-like objects into the sea about 65 miles north-northwest of Kuba Island in the Senkakus, the Japan Coast Guard says. It sails west about six hours later.",
+        "sources": [
+            "https://www.stripes.com/theaters/asia_pacific/2026-04-29/china-research-vessel-japan-nansei-21522947.html"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "3a9be812",
+        "date": "2026-04-20",
+        "title": "Japan protests a new Chinese structure west of the median line",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan's foreign ministry says it has confirmed that China has started installing a new structure west of the Japan-China median line in the East China Sea, and calls it \"extremely regrettable\" that China advances unilateral development while the maritime boundary is not settled. Asian and Oceanian Affairs Bureau director general Kanai lodges a strong protest with Shi Yong, deputy head of China's diplomatic mission in Japan, and urges China to resume talks on the 2008 agreement on joint resource development.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://caliber.az/en/post/tokyo-sharply-criticises-beijing-s-maritime-activity-in-east-china-sea-dispute"
+        ],
+        "note": {
+            "text": "The Center for Strategic and International Studies reports in June 2026 that the crane ship Tiejian Qizhong 5000 built a third new permanent platform in the East China Sea in April 2026, after ones in August 2025 and January 2026.",
+            "source": "https://amti.csis.org/delving-deeper-china-tests-new-waters-in-east-china-sea-oil-and-gas/"
+        },
+        "minor": true
+    },
+    {
+        "id": "b3c6ab3d",
+        "date": "2026-05-18",
+        "title": "China detains two Japanese nationals in Dalian",
+        "kind": "trade",
+        "place": "Dalian",
+        "map": "https://www.google.com/maps/search/?api=1&query=Dalian",
+        "text": "China detains a Japanese national in Dalian on suspicion of smuggling goods banned from trade, and another on 25 May for the same reason. Tokyo discloses the cases on 24 June. Kyodo and Asahi report, citing sources, that one arrest involves attempts to export products containing rare earths, which China restricts, and media report that an employee of a major Japanese electronics firm is among those held.",
+        "people": {
+            "detained": 2
+        },
+        "topics": ["detention", "trade-curb"],
+        "sources": [
+            "https://www.dailymaverick.co.za/article/2026-06-24-china-detains-two-japanese-nationals-suspected-of-smuggling-banned-goods/"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Guo Jiakun confirms the detentions on legal grounds and says Japan \"should educate and remind its citizens and businesses in China to abide by Chinese laws\".",
+            "source": "https://www.dailymaverick.co.za/article/2026-06-24-china-detains-two-japanese-nationals-suspected-of-smuggling-banned-goods/"
+        },
+        "note": {
+            "text": "On 1 July 2026 Kyodo reports, citing sources, that customs authorities in Dalian formally arrested the two, both employees of Fuji Electric, in mid- and late June on suspicion of smuggling prohibited imports or exports, over attempts to ship items from which rare-earth magnets could be taken.",
+            "source": "https://www.straitstimes.com/asia/east-asia/china-arrests-2-japanese-fuji-electric-workers-over-rare-earths-sources"
+        }
+    },
+    {
+        "id": "112a421d",
+        "date": "2026-05-19",
+        "title": "Man attacks Japanese nationals with a knife in a Shanghai restaurant",
+        "kind": "diplomacy",
+        "place": "Shanghai",
+        "map": "https://www.google.com/maps/search/?api=1&query=Shanghai%20World%20Financial%20Center",
+        "text": "A 59-year-old man with a fruit knife attacks three people, two Japanese nationals and a Chinese woman, at a Japanese restaurant in the Shanghai World Financial Center; none has life-threatening injuries. Police seize him at the scene, and local police sources say he has a history of mental illness. Japan asks China to find the truth, punish those responsible and protect Japanese nationals.",
+        "people": {
+            "injured": 2
+        },
+        "topics": ["attack-on-japanese"],
+        "sources": [
+            "https://web.archive.org/web/20260520201726/https://www.japantimes.co.jp/news/2026/05/20/japan/crime-legal/shanghai-knife-attack-2-japanese/"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Guo Jiakun calls it an \"individual public security incident\" and warns against \"groundless speculation\", without saying whether Japanese people were targeted.",
+            "source": "https://web.archive.org/web/20260621215513/https://newsonjapan.com/article/149330.php"
+        }
+    },
+    {
+        "id": "8f7b5b73",
+        "date": "2026-06-09",
+        "title": "China Coast Guard ship claims jurisdiction near Yonaguni",
+        "kind": "sea",
+        "place": "Yonaguni",
+        "map": "https://www.google.com/maps/search/?api=1&query=Yonaguni%20Island",
+        "text": "Chief Cabinet Secretary Minoru Kihara says a Japan Coast Guard patrol ship found a China Coast Guard ship sailing in Japan's exclusive economic zone south of Yonaguni Island. Asked by the Japanese ship, it said it was on a \"routine patrol\" and claimed that China exercises jurisdiction over the area.",
+        "sources": [
+            "https://thediplomat.com/2026/07/china-coast-guard-exercises-jurisdiction-in-japans-exclusive-economic-zone/",
+            "https://www.straitstimes.com/asia/east-asia/japan-protests-china-maritime-claims-near-southern-island"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian says the same day that the ship was \"conducting patrols in accordance with the law\", and that Japan and the Philippines starting maritime boundary talks without China \"seriously infringes on China's maritime rights and interests\".",
+            "source": "https://thediplomat.com/2026/07/china-coast-guard-exercises-jurisdiction-in-japans-exclusive-economic-zone/"
+        },
+        "context": {
+            "text": "On 28 May Japan and the Philippines agreed to start talks on their maritime boundary in the Philippine Sea, which China called \"illegal, null, and void\". Within days, China's transport ministry began a maritime law enforcement and survey operation in waters east of Taiwan.",
+            "source": "https://amti.csis.org/as-tokyo-and-manila-talk-boundaries-beijing-breaks-them/"
+        },
+        "minor": true
+    },
+    {
+        "id": "8b471a4e",
+        "date": "2026-06-22",
+        "title": "Japan protests a Chinese drilling unit in the East China Sea",
+        "kind": "sea",
+        "place": "East China Sea",
+        "text": "Japan protests China's anchoring of a mobile offshore drilling unit on the Chinese side of the median line in the East China Sea, in suspected exploratory drilling for a new gas field. The Japan Coast Guard issues a navigation warning and the foreign ministry dates its protest to 22 June. On 24 June Chief Cabinet Secretary Minoru Kihara says it is \"extremely regrettable that China has continued unilateral development activities\" despite repeated protests, and urges China to resume talks to implement the 2008 accord.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.nationthailand.com/news/40067837",
+            "https://web.archive.org/web/20260706073639/https://mainichi.jp/english/articles/20260624/p2g/00m/0na/037000c",
+            "https://www.jiji.com/jc/article?k=2026062400546&g=pol"
+        ],
+        "minor": true
+    },
+    {
+        "id": "fcd8c28c",
+        "date": "2026-06-29",
+        "title": "China adds 20 more Japanese entities to its export control list",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China adds 20 more Japanese entities to its dual-use export control list.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://www.aljazeera.com/economy/2026/6/29/china-slaps-export-controls-on-dozens-of-japanese-entities"
+        ],
+        "image": {
+            "file": "Ministry_of_Commerce_of_China_(20210527180200).jpg",
+            "alt": "China's commerce ministry in Beijing.",
+            "credit": "N509FZ",
+            "license": "CC BY-SA 4.0"
+        },
+        "china": {
+            "text": "A commerce ministry spokesperson says the measures are \"entirely legitimate, reasonable and lawful\" and do not affect normal trade, and that Japan \"has shown no remorse\" and is pushing toward \"new militarism\".",
+            "source": "https://www.aljazeera.com/economy/2026/6/29/china-slaps-export-controls-on-dozens-of-japanese-entities"
+        },
+        "minor": true
+    },
+    {
+        "id": "3ab597d8",
+        "date": "2026-06-29",
+        "title": "Chinese coast guard ships claim waters near Yonaguni",
+        "kind": "sea",
+        "place": "Yonaguni",
+        "map": "https://www.google.com/maps/search/?api=1&query=Yonaguni%20Island",
+        "text": "Japan's chief cabinet secretary Minoru Kihara says Chinese coast guard ships have been entering Japan's exclusive economic zone near Yonaguni Island and claiming the waters as their own, and that Japan has protested repeatedly through diplomatic channels.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://web.archive.org/web/20260703043828/https://www.japantimes.co.jp/news/2026/06/29/japan/politics/china-coast-guard-japan-eez/",
+            "https://www.straitstimes.com/asia/east-asia/japan-protests-china-maritime-claims-near-southern-island",
+            "https://en.wikipedia.org/wiki/China%E2%80%93Japan_relations"
+        ],
+        "context": {
+            "text": "At a summit in late May, Prime Minister Takaichi and Philippine President Marcos agreed to start talks on the maritime boundary between their two countries. China's foreign ministry called the talks \"completely illegal, null and void\".",
+            "source": "https://web.archive.org/web/20260703043828/https://www.japantimes.co.jp/news/2026/06/29/japan/politics/china-coast-guard-japan-eez/"
+        }
+    },
+    {
+        "id": "b4548207",
+        "date": "2026-06-30",
+        "title": "China Coast Guard orders Japanese survey ships to leave",
+        "kind": "sea",
+        "place": "Northwest of Okinawa",
+        "text": "At about 10 pm, a China Coast Guard ship radios the Japan Coast Guard survey ship Takuyo, about 290 km northwest of Okinawa's main island, to stop its survey and leave at once, and repeats the demand at about 10:35 pm. The next afternoon a Chinese ship makes the same demand four times by midnight to the survey ship Koyo, about 80 km north-northwest of Uotsuri Island. Both ships reply that their work is legitimate under international law and carry on. Japan protests through diplomatic channels that the survey is in its exclusive economic zone and that China's demand is unacceptable. NHK reports the first demand as the sixth by a Chinese government ship since 2012.",
+        "topics": ["japan-protest"],
+        "sources": [
+            "https://www.aa.com.tr/en/asia-pacific/japan-protests-chinese-demand-to-halt-east-china-sea-survey-as-tensions-deepen/3983322",
+            "https://sg.finance.yahoo.com/news/china-warns-japan-survey-ships-032056132.html",
+            "https://www3.nhk.or.jp/nhkworld/en/news/20260701_20/",
+            "https://www3.nhk.or.jp/nhkworld/en/news/20260702_05/"
+        ],
+        "context": {
+            "text": "In May Japan and the Philippines agreed to start talks on their maritime border; China objected, and in June it began a \"special maritime traffic enforcement operation\" east of Taiwan.",
+            "source": "https://sg.finance.yahoo.com/news/china-warns-japan-survey-ships-032056132.html"
+        }
+    },
+    {
+        "id": "fcbf377d",
+        "date": "2026-07",
+        "title": "Shanghai officials bar songs with Japanese lyrics",
+        "kind": "culture",
+        "place": "Shanghai",
+        "text": "Officials in several Shanghai districts tell music venues that songs with Japanese lyrics should not be performed on stage, according to entertainment industry sources. Some concerts of Japanese idol music and anime songs are canceled after organizers fail to get permission.",
+        "topics": ["cancellation"],
+        "sources": [
+            "https://www.straitstimes.com/asia/east-asia/chinese-amateur-underground-idols-in-shanghai-urged-not-to-sing-japanese-songs"
+        ]
+    },
+    {
+        "id": "51b509e5",
+        "date": "2026-07-03",
+        "title": "Chinese research ship surveys west of Kume Island",
+        "kind": "sea",
+        "place": "West of Kume Island, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Kume%20Island",
+        "text": "At about 11:15 am, a Japan Coast Guard patrol ship sees the Chinese research ship Dong Fang Hong 3 extending a wire-like object into the sea inside Japan's exclusive economic zone, about 109 km west of Kume Island, and radios it to stop, saying marine research without Japan's consent is not permitted. The ship leaves to the west of the Japan-China median line at about 12:57 pm on 8 July.",
+        "sources": [
+            "https://web.archive.org/web/20260714102052/https://www.nippon.com/en/news/yjj2026070301078/",
+            "https://www.jiji.com/jc/article?k=2026070301078&g=pol"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "cfe2cd83",
+        "date": "2026-07-07",
+        "title": "Japanese and Chinese coast guards face off at the Senkakus",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "Coast guard ships from Japan and China face off near the Senkaku Islands, each saying it drove out the other's vessels. Japan's coast guard says it ordered two Chinese ships, which approached a Japanese fishing boat, to leave its territorial waters by about 9:20 am, and calls the entry \"a violation of international law\". It is rare for Chinese ships to approach Japanese fishing boats; they had last entered the waters on 10 June.",
+        "topics": ["senkaku-entry"],
+        "sources": [
+            "https://web.archive.org/web/20260707073538/https://www.japantimes.co.jp/news/2026/07/07/japan/japan-china-ships-expel-near-senkaku/"
+        ],
+        "china": {
+            "text": "The China Coast Guard says the Japanese fishing boat Zuihou Maru \"intruded into the territorial waters\" and that its vessels \"took necessary measures to warn and expel it\".",
+            "source": "https://web.archive.org/web/20260707073538/https://www.japantimes.co.jp/news/2026/07/07/japan/japan-china-ships-expel-near-senkaku/"
+        }
+    },
+    {
+        "id": "334421ed",
+        "date": "2026-07-13",
+        "title": "China protests Japanese patrol ships sheltering from a typhoon",
+        "kind": "diplomacy",
+        "place": "Taiwan Strait",
+        "map": "https://www.google.com/maps/search/?api=1&query=Taiwan%20Strait",
+        "text": "Diplomatic sources say China has lodged a protest with Japan through diplomatic channels over Japan Coast Guard patrol vessels that sheltered in the Taiwan Strait the week before, as Typhoon Bavi approached Okinawa. A Japanese government source says vessels of other countries were also sheltering there. Tokyo tells Beijing it cannot accept the protest. China also protested in September 2022 over Japanese patrol vessels sheltering in the strait during a typhoon.",
+        "sources": [
+            "https://globalnation.inquirer.net/330844/china-protests-japan-ships-sheltering-in-taiwan-strait-amid-typhoon-bavi"
+        ],
+        "minor": true
+    },
+    {
+        "id": "f3057adc",
+        "date": "2026-07-19",
+        "title": "Chinese destroyer holds live-fire drills in Japan's zone",
+        "kind": "sea",
+        "place": "Near Okinotorishima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Okinotorishima",
+        "text": "A Chinese destroyer conducts live-fire drills inside Japan's exclusive economic zone, about 180 km southwest of Okinotorishima, while Russian vessels sail with it. It is the first time Japan publicly discloses a Chinese live-fire drill in its zone. On 21 July Japan protests to China through diplomatic channels, saying such drills could endanger nearby ships.",
+        "sources": [
+            "https://www.internazionale.it/ultime-notizie-reuters/2026/07/21/chinese-destroyer-held-live-fire-drill-in-japan-s-eez-japan-says"
+        ],
+        "china": {
+            "text": "Foreign ministry spokesperson Lin Jian calls Japan's concerns \"completely unreasonable\" and says China's activities on the high seas follow international law. China argues that Okinotori is a reef, so Japan has no exclusive economic zone around it.",
+            "source": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/21/chinese-destroyer-held-live-fire-drill-in-japan-s-eez-japan-says"
+        }
+    },
+    {
+        "id": "72e91ef3",
+        "date": "2026-08-07",
+        "title": "China Coast Guard tails a Japanese patrol ship in the Taiwan Strait",
+        "kind": "sea",
+        "place": "Taiwan Strait",
+        "map": "https://www.google.com/maps/search/?api=1&query=Taiwan%20Strait",
+        "text": "China Coast Guard vessel No. 2304 tails the Japan Coast Guard patrol vessel Urado as it sails from waters off Taichung toward the Penghu islands to shelter from Typhoon Dolphin, according to reports cited by Taiwan's Ocean Affairs Council. At 3 pm the next day a vessel tracking map shows Urado flanked by China Coast Guard ships Nos. 2301 and 2504, about 35 nautical miles off Penghu. Taiwan says emergency shelter should not be used to challenge its sovereignty or jurisdiction.",
+        "sources": ["https://www.taipeitimes.com/News/taiwan/archives/2026/08/10/2003862235"],
+        "minor": true
+    },
+    {
+        "id": "b8e1cd56",
+        "date": "2026-08-15",
+        "title": "Chinese research ship works off Kuba Island",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "At about 4:50 pm, the Japan Coast Guard sees the Chinese research ship Xiang Yang Hong 21 operating in Japan's exclusive economic zone off Kuba Island. It leaves at about 10:15 pm. Four of the 14 Chinese surveys the 11th Regional Coast Guard counts in 2026 by late September are near Kuba.",
+        "sources": [
+            "https://web.archive.org/web/20260904133018/https://www.japantimes.co.jp/news/2026/08/17/japan/china-ship-eez/",
+            "https://www.stripes.com/theaters/asia_pacific/2026-09-29/china-marine-research-vessels-japan-23010891.html"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "eab96077",
+        "date": "2026-08-16",
+        "title": "Chinese research ship surveys again west of Kume Island",
+        "kind": "sea",
+        "place": "West of Kume Island, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Kume%20Island",
+        "text": "A Japan Coast Guard patrol ship sees the Chinese research vessel Dong Fang Hong 2 extending a wire-like object into the sea about 106 km west of Kume Island, inside Japan's exclusive economic zone. The coast guard radios it to stop, saying marine research without Japan's consent is not permitted. The vessel is still at work the next morning.",
+        "sources": [
+            "https://web.archive.org/web/20260904133018/https://www.japantimes.co.jp/news/2026/08/17/japan/china-ship-eez/"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "9885d1b3",
+        "date": "2026-08-17",
+        "title": "Third Chinese research ship in Japan's zone in three days",
+        "kind": "sea",
+        "place": "South of Hateruma, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Hateruma%20Island",
+        "text": "At about 1:35 pm, the Japan Coast Guard sees the Chinese research ship Xiang Yang Hong 03 extending a wire-like object into the sea inside Japan's exclusive economic zone, about 85 km south-southeast of Hateruma Island. After repeated radio demands to stop, it leaves the zone at about 7:35 am on 25 August. It is the third Chinese research ship in the zone in three days, after the Xiang Yang Hong 21 off Kuba Island on 15 August and the Dong Fang Hong 2 off Kume Island on 16 August.",
+        "sources": [
+            "https://web.archive.org/web/20260827020308/https://www.nippon.com/en/news/yjj2026082500943/",
+            "https://www.jiji.com/jc/article?k=2026082500943&g=soc",
+            "https://amti.csis.org/as-tokyo-and-manila-talk-boundaries-beijing-breaks-them/"
+        ],
+        "context": {
+            "text": "After Japan and the Philippines announced maritime boundary talks on 28 May, China sent law enforcement and survey ships to waters east of Taiwan. A China Coast Guard ship on patrol there since 4 August was joined on 14 August by the Xiang Yang Hong 03 for a survey.",
+            "source": "https://amti.csis.org/as-tokyo-and-manila-talk-boundaries-beijing-breaks-them/"
+        },
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "48fe0a7b",
+        "date": "2026-09-08",
+        "title": "China sets deposits of up to 99.2% on Japanese dichlorosilane",
+        "kind": "trade",
+        "place": "Beijing",
+        "text": "China's commerce ministry says companies importing dichlorosilane from Japan must pay cash deposits of up to 99.2 percent.",
+        "topics": ["trade-curb"],
+        "sources": [
+            "https://web.archive.org/web/20260908033145/https://www.japantimes.co.jp/business/2026/09/08/economy/china-japan-imports-anti-dumping/",
+            "https://en.wikipedia.org/wiki/2025%E2%80%932026_China%E2%80%93Japan_diplomatic_crisis"
+        ],
+        "context": {
+            "text": "On 7 November 2025 Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        }
+    },
+    {
+        "id": "d64cb3af",
+        "date": "2026-09-17",
+        "title": "Two Chinese research ships survey near the Senkakus",
+        "kind": "sea",
+        "place": "Senkaku Islands",
+        "text": "At about 5:35 pm, the Japan Coast Guard sees the Chinese research ship Haiyang Dizhi 7 dropping a wire-like object into the sea inside Japan's exclusive economic zone, about 141 km north-northwest of Kuba Island. It leaves the zone at about 8:05 pm the next day. On 18 September at about 7:10 am, a patrol ship sees another Chinese research ship, the Xiang Yang Hong 18, doing the same off Kuba Island and radios that marine research without Japan's consent is not acceptable. It leaves at about 3:10 pm.",
+        "sources": [
+            "https://web.archive.org/web/20260920042632/https://www.nippon.com/en/news/yjj2026091900268/",
+            "https://www.jiji.com/jc/article?k=2026091900268&g=pol",
+            "https://www.jiji.com/jc/article?k=2026091801050&g=soc"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "f183d157",
+        "date": "2026-09-24",
+        "title": "Chinese consul general calls Japan \"world champion\" of anti-China",
+        "kind": "diplomacy",
+        "place": "Hotel New Otani, Osaka",
+        "map": "https://www.google.com/maps/search/?api=1&query=Hotel+New+Otani+Osaka",
+        "text": "At a reception for China's National Day, held by the Chinese consulate general at the Hotel New Otani in Osaka, consul general Xue Jian says Japan \"has become the world champion\" of being anti-China and hating China.",
+        "sources": [
+            "https://news.yahoo.co.jp/articles/d28fc61c71cde2f799a413107399462b6664704b",
+            "https://web.archive.org/web/20260924170347/https://www.fnn.jp/articles/-/1120500"
+        ],
+        "posts": [
+            "https://x.com/ChnConsul_osaka/status/2103104309311266860",
+            "https://ghostarchive.org/archive/xIfDu"
+        ],
+        "note": {
+            "text": "More than 700 guests attended the reception at the Hotel New Otani Osaka, in Chuo Ward.",
+            "source": "https://kansai-pressclub.jp/?p=23114"
+        },
+        "quote": {
+            "text": "日本は反中・嫌中という点で世界チャンピオンになった",
+            "lang": "ja",
+            "by": "Xue Jian, 2026-09-24, as reported by FNN",
+            "accounts": ["https://x.com/xuejianosaka"]
+        }
+    },
+    {
+        "id": "1769cf3a",
+        "date": "2026-09-27",
+        "title": "Chinese research ship Kexue surveys north of Ishigaki",
+        "kind": "sea",
+        "place": "North of Ishigaki, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Ishigaki%20Island",
+        "text": "A Japan Coast Guard ship sees the Chinese marine research ship Kexue dropping what appears to be a wire into the sea at about 12:10 pm, about 72 km north of Ishigaki Island inside Japan's exclusive economic zone. The coast guard radios it to stop, saying ocean surveys there without Japan's consent are not allowed. The ship keeps putting wire-like objects into the sea from its side and stern, and leaves the zone on 2 October after repeated orders. The coast guard counts 14 unapproved Chinese surveys in Japan's zone so far in 2026, against six in 2025.",
+        "sources": [
+            "https://www.freemalaysiatoday.com/category/world/2026/10/06/chinese-survey-ship-leaves-japan-s-exclusive-economic-zone-after-protest",
+            "https://www.stripes.com/theaters/asia_pacific/2026-09-29/china-marine-research-vessels-japan-23010891.html",
+            "https://web.archive.org/web/20260927121546/https://www.japantimes.co.jp/news/2026/09/27/japan/chinese-research-ship-japans-eez/"
+        ],
+        "china": {
+            "text": "China says its activities in the region are peaceful and lawful. On 6 August, foreign ministry spokesman Lin Jian said they \"are in strict compliance with relevant regulations of international law, aimed at improving humanity's scientific knowledge of the ocean\".",
+            "source": "https://www.stripes.com/theaters/asia_pacific/2026-09-29/china-marine-research-vessels-japan-23010891.html"
+        },
+        "topics": ["survey"]
+    },
+    {
+        "id": "8f83d2d6",
+        "date": "2026-10-14",
+        "title": "Chinese carrier Liaoning flies aircraft in Japan's zone",
+        "kind": "sea",
+        "place": "South of Ishigaki Island",
+        "map": "https://www.google.com/maps/search/?api=1&query=Ishigaki%20Island",
+        "text": "The Chinese carrier Liaoning, with three other warships, launches and recovers aircraft about 155 miles south of Ishigaki Island, inside Japan's exclusive economic zone, and then sails between Okinawa's main island and Miyako Island into the Pacific. Japan scrambles fighters and sends the destroyer Yugiri, a P-1 and a P-3C patrol plane to monitor. The group was first seen on 13 October, about 242 miles southwest of the Danjo Islands.",
+        "topics": ["carrier-move"],
+        "sources": [
+            "https://www.stripes.com/theaters/asia_pacific/2026-10-15/china-aircraft-carrier-liaoning-okinawa-23160511.html"
+        ],
+        "china": {
+            "text": "China's defense ministry says the Liaoning-led task group is in \"annual routine training\" in the Western Pacific, carried out under international law and established practices, and \"not directed at any specific country or target\".",
+            "source": "https://www.stripes.com/theaters/asia_pacific/2026-10-15/china-aircraft-carrier-liaoning-okinawa-23160511.html"
+        },
+        "minor": true
+    },
+    {
+        "id": "527944b3",
+        "date": "2026-10-22",
+        "title": "Chinese coast guard follows Japanese patrol ships in the Taiwan Strait",
+        "kind": "sea",
+        "place": "Taiwan Strait",
+        "map": "https://www.google.com/maps/search/?api=1&query=Taiwan%20Strait",
+        "text": "Eight Japan Coast Guard patrol ships head north along the Taiwan Strait median line at 6 am to shelter from Typhoon Champi and reach waters southwest of Qimei Island in the Penghu islands, outside Taiwan's 24-nautical-mile contiguous zone. Five China Coast Guard ships follow them. Taiwan's Coast Guard Administration says on 23 October that China is trying to give the false impression that the strait is part of its internal waters.",
+        "sources": [
+            "https://focustaiwan.tw/politics/202610230016",
+            "https://www.taiwannews.com.tw/news/6464190"
+        ],
+        "context": {
+            "text": "In July 2026 China protested to Japan over Japan Coast Guard ships sheltering in the same strait from Typhoon Bavi, and Tokyo said it could not accept the protest.",
+            "source": "https://globalnation.inquirer.net/330844/china-protests-japan-ships-sheltering-in-taiwan-strait-amid-typhoon-bavi"
+        },
+        "china": {
+            "text": "Defense ministry spokesperson Zhang Xiaogang says on 29 October that the China Coast Guard carried out \"full escort and surveillance\" of the Japanese ships, and accuses Japan of using the typhoon shelter as an excuse for \"political provocation\".",
+            "source": "https://world.storm.mg/articles/1177082"
+        },
+        "minor": true
+    },
+    {
+        "id": "6c70288e",
+        "date": "2026-10-27",
+        "title": "Chinese coast guard and navy ships pass the Osumi Strait together",
+        "kind": "sea",
+        "place": "Osumi Strait, Kagoshima",
+        "map": "https://www.google.com/maps/search/?api=1&query=Osumi%20Strait",
+        "text": "A Chinese coast guard ship sails with three Chinese navy ships, including missile destroyers, about 200 km west of Kuchinoerabu Island at around 10 am, then east through the Osumi Strait into the Pacific. Japan's Joint Staff announces it on 28 October; it is the first time the ministry has disclosed Chinese coast guard and navy ships passing through a strait around Japan together. Maritime Self-Defense Force ships and patrol aircraft monitor them.",
+        "sources": [
+            "https://news.usni.org/2026/10/30/usni-news-western-pacific-pulse-oct-30-2026",
+            "https://web.archive.org/web/20261109010808/https://www.nippon.com/en/articles/-/56550",
+            "https://www.jiji.com/jc/article?k=2026102801183&g=pol"
+        ],
+        "minor": true
+    },
+    {
+        "id": "96e715d7",
+        "date": "2026-10-29",
+        "title": "China's foreign ministry criticizes the TBS drama Vivant",
+        "kind": "culture",
+        "place": "Beijing",
+        "text": "China's foreign ministry spokesperson Guo Jiakun says at a regular briefing that the TBS drama Vivant \"once again exposes the fact that there has always been a force within Japan that seeks to vilify and smear China through cultural products and spread anti-China sentiment\".",
+        "sources": [
+            "https://www.cnn.com/2026/10/31/china/mbappe-sanrio-china-controversies-intl-hnk",
+            "https://www.bnnbloomberg.ca/business/company-news/2026/10/29/hello-kitty-firm-apologizes-scraps-japan-tv-tie-up-after-china-anger/"
+        ],
+        "image": {
+            "file": "Guo_Jiakun_(2025-01-06).png",
+            "alt": "Foreign ministry spokesperson Guo Jiakun.",
+            "credit": "China News Service",
+            "license": "CC BY 3.0"
+        },
+        "context": {
+            "text": "Season 2 of the TBS drama Vivant, shown from July 2026, has a fictional Chinese intelligence network that tortures Japanese agents. China's state-run Global Times called the Sanrio tie-up \"anti-China content\".",
+            "source": "https://www.tokyoweekender.com/entertainment/movies-tv/sanrio-cuts-ties-with-vivant-amid-china-backlash/"
+        }
+    },
+    {
+        "id": "7f048a67",
+        "date": "2026-10-29",
+        "title": "Sanrio ends its Vivant tie-up after Global Times criticism",
+        "kind": "culture",
+        "place": "Tokyo",
+        "text": "Sanrio apologizes for its merchandise tie-up with the TBS drama Vivant and ends it. Before the apology, China's state-run Global Times accused the show of \"smearing China\" and called the tie-up \"anti-China content\".",
+        "sources": [
+            "https://www.bnnbloomberg.ca/business/company-news/2026/10/29/hello-kitty-firm-apologizes-scraps-japan-tv-tie-up-after-china-anger/",
+            "https://www.tokyoweekender.com/entertainment/movies-tv/sanrio-cuts-ties-with-vivant-amid-china-backlash/"
+        ],
+        "posts": ["https://corporate.sanrio.co.jp/information/20261029/"],
+        "image": {
+            "file": "Sanrio_Puroland.jpg",
+            "alt": "Sanrio Puroland in Tokyo.",
+            "credit": "Kakidai",
+            "license": "CC BY-SA 4.0"
+        },
+        "context": {
+            "text": "Season 2 of the TBS drama Vivant, shown from July 2026, has a fictional Chinese intelligence network that tortures Japanese agents.",
+            "source": "https://www.tokyoweekender.com/entertainment/movies-tv/sanrio-cuts-ties-with-vivant-amid-china-backlash/"
+        },
+        "minor": true
+    },
+    {
+        "id": "63a00306",
+        "date": "2026-10-30",
+        "title": "Chinese research ship Tongji surveys southwest of Hateruma",
+        "kind": "sea",
+        "place": "Southwest of Hateruma, Okinawa",
+        "map": "https://www.google.com/maps/search/?api=1&query=Hateruma%20Island",
+        "text": "At about 9:40 am, the Japan Coast Guard sees the Chinese marine research ship Tongji dropping what appears to be a wire into the sea inside Japan's exclusive economic zone, about 141 km southwest of Hateruma Island. It leaves the area at about 6:40 pm the next day.",
+        "sources": [
+            "https://web.archive.org/web/20261109100130/https://www.nippon.com/en/articles/-/56730"
+        ],
+        "topics": ["survey"],
+        "minor": true
+    },
+    {
+        "id": "8901023c",
+        "date": "2026-11-18",
+        "title": "Retired envoy meets Takaichi off her plane at APEC",
+        "kind": "diplomacy",
+        "place": "Shenzhen",
+        "map": "https://www.google.com/maps/search/?api=1&query=Shenzhen",
+        "text": "Arriving for the APEC summit in Shenzhen, Prime Minister Sanae Takaichi is met off her plane by Zhang Qiyue, a retired former ambassador, Reuters reports. Other leaders are met by senior officials, military bands and crowds of young people waving flowers; she gets a modest guard of honour, The Guardian reports. Chief Cabinet Secretary Minoru Kihara says the host extended the customary courtesies to her, as to the other leaders.",
+        "sources": [
+            "https://www.koreatimes.co.kr/world/20261120/from-tarmac-to-apec-summit-table-japans-pm-cuts-a-lonely-figure",
+            "https://www.theguardian.com/world/2026/nov/19/china-gives-japan-pm-frosty-welcome-apec",
+            "https://www.thestandard.com.hk/china/article/348928/Japan-PM-Takaichi-gets-muted-reception-as-Beijing-sends-retired-envoy"
+        ],
+        "china": {
+            "text": "A foreign ministry spokesperson, asked about Takaichi's welcome, says China made appropriate protocol arrangements for all participants.",
+            "source": "https://www.koreatimes.co.kr/world/20261120/from-tarmac-to-apec-summit-table-japans-pm-cuts-a-lonely-figure"
+        },
+        "context": {
+            "text": "On 7 November 2025 Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
+            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
+        },
+        "note": {
+            "text": "A gap of about 40 cm is left between her plane door and the boarding stairs. Jiji, citing sources, reports on 24 November that a fault in the stairs lifting mechanism likely caused it; Kihara says Japan saw the gap and warned those aboard before they stepped off.",
+            "source": "https://web.archive.org/web/20261124040109/https://www.japantimes.co.jp/news/2026/11/24/japan/politics/japan-takaichi-china-arrival-faulty-stairs/"
+        }
+    },
+    {
+        "id": "46aa36b7",
+        "date": "2026-11-30",
+        "title": "Japanese woman, 19, killed in Tokyo; China's state media blames Tokyo",
+        "kind": "diplomacy",
+        "place": "Tokyo",
+        "text": "A 20-year-old Chinese student is arrested after a 19-year-old Japanese university student is pushed onto the tracks at Bakurocho Station in Tokyo and killed by a train. On 3 December China's state-run Global Times says in an editorial that turning an individual criminal case into a national or ethnic issue is a despicable political tactic, and warns against \"attempts by some Japanese Right-wing groups to exploit the victim's death to stir up anti-China sentiment\". Its title says Tokyo cannot escape responsibility for protests at China's embassy.",
+        "people": {
+            "killed": 1
+        },
+        "topics": ["attack-on-japanese"],
+        "sources": [
+            "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo",
+            "https://www.yahoo.com/news/world/articles/railway-station-killing-centre-spat-080000189.html",
+            "https://www.voanews.com/a/fatal-tokyo-platform-attack-further-strains-japan-china-relations-20261204/8231300.html",
+            "https://news.yahoo.co.jp/articles/e60b3b6c47565914a84d12e7055ba2bab29102d8"
+        ],
+        "posts": ["https://x.com/SpoxCHN_MaoNing/status/2127696389769412687"],
+        "note": {
+            "text": "On 1 December, the day after the killing, foreign ministry spokesperson Mao Ning answers a question from state broadcaster CCTV at the Beijing briefing on plans by the Nagasaki Atomic Bomb Museum to call the Nanjing Massacre the \"Nanjing Incident\", then posts the answer in Japanese on X, calling the massacre a crime of Japanese militarism; China's embassy in Japan shares the post. The post does not mention the killing; upper house member Seki Hei says she raised Nanjing \"with no context\" the day after.",
+            "source": "https://www.j-cast.com/2026/12/04519586.html",
+            "date": "2026-12-01",
+            "quote": {
+                "text": "南京大虐殺は、日本軍国主義が犯した残虐な犯罪であり、東京裁判ですでに、いわゆる「事件」ではなく「虐殺」として明確に認定されています。これは歴史的事実であり、歴史的に確定した結論です。いかなる歪曲も曖昧化も許されません。…",
+                "lang": "ja",
+                "by": "Mao Ning 毛宁 (@SpoxCHN_MaoNing), 2026-12-01 18:28 JST",
+                "accounts": ["https://x.com/SpoxCHN_MaoNing"]
+            }
+        },
+        "china": {
+            "text": "On 7 December, a week after the killing and after protests at China's embassy in Tokyo, foreign ministry spokesperson Mao Ning calls it \"a tragedy that no one wanted to see\" and expresses regret, China's first. Answering Tokyo governor Yuriko Koike, who linked the killing to anti-Japan films shown in China, she says \"there is no such thing as so-called 'anti-Japan education' in China\".",
+            "source": "https://news.sbs.co.kr/english/article.do?news_id=N1008881602",
+            "date": "2026-12-07"
+        },
+        "image": {
+            "file": "Mao_Ning_(2023-05-24).jpg",
+            "alt": "Foreign ministry spokesperson Mao Ning.",
+            "credit": "China News Service",
+            "license": "CC BY 3.0"
+        }
+    },
+    {
+        "id": "d8b1f53e",
+        "date": "2026-12-02",
+        "title": "China flies combat patrols, citing \"provocative acts\" by Japan",
+        "kind": "air",
+        "place": "East China Sea",
+        "text": "China's Eastern Theater Command says its aircraft flew combat readiness patrols over the East China Sea in response to \"provocative acts\" by Japan, without saying what they were. Japan's Joint Staff says a Chinese H-6 bomber and two Y-9 intelligence planes flew toward Okinawa that afternoon, and a TB-001 drone flew between Yonaguni and Taiwan the next day; Japan scrambles fighters. Japan's defense ministry says it \"cannot accept the allegations made by China\".",
+        "sources": [
+            "https://thedefensepost.com/2026/12/04/china-patrols-japanese-provocations/",
+            "https://web.archive.org/web/20261203034515/https://www.japantimes.co.jp/news/2026/12/03/japan/patrols-east-china-sea/",
+            "https://www.stripes.com/theaters/asia_pacific/2026-12-03/china-air-patrols-japan-warning-23649468.html"
+        ]
+    }
+]

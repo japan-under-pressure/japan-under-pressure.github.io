@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Japan Under Pressure</title>
+        <meta name="description" content="A sourced timeline of China's pressure on Japan." />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Japan Under Pressure" />
+        <meta
+            property="og:description"
+            content="A sourced timeline of China's pressure on Japan: at sea, in the air, in diplomacy, trade, culture and cyberspace."
+        />
+        <meta property="og:url" content="https://japan-under-pressure.github.io/" />
+        <meta property="og:image" content="https://japan-under-pressure.github.io/og.png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta
+            property="og:image:alt"
+            content="Japan Under Pressure: a sourced timeline of China's pressure on Japan"
+        />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link
+            rel="alternate"
+            type="application/atom+xml"
+            title="Japan Under Pressure"
+            href="feed.xml"
+        />
+        <meta name="theme-color" content="#0a0b0e" media="(prefers-color-scheme: dark)" />
+        <meta name="theme-color" content="#f2f1ee" media="(prefers-color-scheme: light)" />
+        <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="icon.png" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="preload" href="data/events.json" as="fetch" crossorigin />
+        <link rel="preload" href="data/senkaku.json" as="fetch" crossorigin />
+        <script>
+            // Apply a saved theme before the first paint; "auto" follows the system
+            try {
+                document.documentElement.style.colorScheme =
+                    { light: "light", dark: "dark" }[localStorage.theme] ?? ""
+            } catch {}
+        </script>
+        <script type="module" src="app.js"></script>
+    </head>
+
+    <body>
+        <a class="skip" href="#feed">Skip to the events</a>
+        <div class="page">
+            <aside class="side">
+                <h1>
+                    <a href="./" id="home"><span>Japan Under</span> <em>Pressure</em></a>
+                </h1>
+                <p class="lede">
+                    China's pressure on Japan at sea, in the air, in diplomacy, trade, culture and
+                    cyberspace. One short line per event, each with a source.
+                </p>
+                <p class="updated" id="updated" hidden></p>
+                <p class="stats" id="stats">
+                    <span><b id="n-events">0</b><i id="since">events</i></span>
+                    <button class="stat" id="senkaku" type="button" aria-pressed="false">
+                        <b><i id="days">0</i><small id="of"></small></b>
+                        <span>Senkaku days, <i id="range"></i></span>
+                        <span class="meter" aria-hidden="true"><span id="meter"></span></span>
+                    </button>
+                </p>
+                <div class="filters" id="filters" role="group" aria-label="Filters">
+                    <button data-kind="sea" aria-pressed="false">Sea</button>
+                    <button data-kind="air" aria-pressed="false">Air</button>
+                    <button data-kind="diplomacy" aria-pressed="false">Diplomacy</button>
+                    <button data-kind="trade" aria-pressed="false">Trade</button>
+                    <button data-kind="culture" aria-pressed="false">Culture</button>
+                    <button data-kind="cyber" aria-pressed="false">Cyber</button>
+                    <button type="button" id="minor" aria-pressed="false">Show minor</button>
+                </div>
+                <nav class="side-nav" aria-label="About">
+                    <a href="#how">How this works</a>
+                    <a href="#background">Background</a>
+                    <a href="data/events.json">Data (JSON)</a>
+                    <a href="feed.xml">Feed</a>
+                    <button type="button" id="keys">Keys</button>
+                </nav>
+                <p class="fine">
+                    Senkaku days: days this year with Chinese government ships in the waters next to
+                    the islands, out of the days the Coast Guard data covers so far; click to show
+                    the Senkaku events. Data:
+                    <a href="https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html"
+                        >Japan Coast Guard</a
+                    >
+                    (PDL1.0,
+                    <a
+                        href="https://web.archive.org/web/https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html"
+                        >Archive</a
+                    >).
+                </p>
+                <div class="theme" id="theme" role="group" aria-label="Theme">
+                    <button type="button" data-theme="auto">Auto</button>
+                    <button type="button" data-theme="light">Light</button>
+                    <button type="button" data-theme="dark">Dark</button>
+                </div>
+            </aside>
+
+            <main class="main">
+                <div class="head-bar" id="head-bar">
+                    <button class="search-wide" id="open-search" type="button">
+                        <span>Search events<span class="wide"> by word, place or date</span></span>
+                        <kbd class="mod-k">⌘K</kbd>
+                    </button>
+                    <select class="pill" id="jump" aria-label="Jump to a month"></select>
+                    <button class="pill ico sort" id="order" type="button">
+                        <span>Newest first</span>
+                    </button>
+                    <button class="pill expand" id="expand" type="button" aria-pressed="false">
+                        Expand all
+                    </button>
+                </div>
+                <p class="summary" id="summary" aria-live="polite" hidden></p>
+                <noscript>
+                    <p class="empty">
+                        The list needs JavaScript. Without it, read the
+                        <a href="feed.xml">feed</a> or the <a href="data/events.json">data</a>.
+                    </p>
+                </noscript>
+                <ol id="feed"></ol>
+                <button class="pill top" id="top" type="button" aria-label="Back to top">↑</button>
+
+                <section class="about" id="how">
+                    <h2>How this works</h2>
+                    <ul>
+                        <li>
+                            <strong>What counts</strong> Actions of the Chinese state that concern
+                            Japan, such as ships, aircraft, detentions, trade curbs, cyberattacks
+                            and official statements. A few entries record attacks on Japanese people
+                            or Japan's missions by private people; they say who did it and give the
+                            state's response where a source reports one. Minor entries, such as
+                            repeats, lawful passages and routine protests, are hidden until you
+                            click "Show minor"; the counts include them.
+                        </li>
+                        <li>
+                            <strong>Sources</strong> Entries link neutral news outlets, research
+                            bodies or international organizations first. Government pages only check
+                            numbers, except in the few cases where no other source exists. Wikipedia
+                            is never the only source. Links come with a Wayback Machine copy
+                            wherever one could be saved.
+                        </li>
+                        <li>
+                            <strong>China's side</strong> "China's position" shows what the Chinese
+                            government said, as reported by a third party.
+                        </li>
+                        <li>
+                            <strong>Senkaku days</strong> Days this year with Chinese government
+                            ships in the waters next to the Senkaku Islands, out of the days the
+                            Coast Guard data covers so far. Data:
+                            <a href="https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html"
+                                >Japan Coast Guard</a
+                            >
+                            (PDL1.0,
+                            <a
+                                href="https://web.archive.org/web/https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html"
+                                >Archive</a
+                            >).
+                        </li>
+                        <li>
+                            <strong>Data</strong> Every entry is in
+                            <a href="data/events.json">data/events.json</a> and in the
+                            <a href="feed.xml">Atom feed</a>. The address keeps the filters and the
+                            order you choose, so a view can be shared as a link. "New" marks entries
+                            added since your last visit, as this browser remembers it.
+                        </li>
+                        <li>
+                            <strong>Keyboard</strong> <kbd>/</kbd> or
+                            <kbd class="mod-k">⌘K</kbd> searches; <kbd>j</kbd> and <kbd>k</kbd> move
+                            between entries; <kbd>Enter</kbd> opens one and <kbd>Esc</kbd> closes
+                            it; <kbd>?</kbd> lists the keys. Where the browser supports it, its own
+                            find also opens the entries it matches.
+                        </li>
+                        <li>
+                            <strong>License</strong> Entries:
+                            <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+                            The site: <a href="https://opensource.org/license/mit">MIT</a>. Quotes,
+                            images and Coast Guard data keep their own terms. Images come from
+                            Wikimedia Commons, with credits under each one.
+                        </li>
+                    </ul>
+
+                    <h2 id="background">Background</h2>
+                    <p class="card">
+                        Japan made the Senkaku Islands part of its territory by Cabinet decision on
+                        January 14, 1895, after surveys found no sign of Qing rule. After the war
+                        they were under US administration until their return to Japan in May 1972.
+                        China and Taiwan first claimed them in 1971, after a 1968–69 UN survey
+                        pointed to oil under the East China Sea. China's position: its Ming dynasty
+                        counted the islands as its maritime territory and the Qing placed them under
+                        Taiwan; Japan used its victory in the 1894–95 war to annex them, so the
+                        Cairo and Potsdam declarations cover them. Sources:
+                        <a href="https://www.mofa.go.jp/region/asia-paci/senkaku/basic_view.html"
+                            >Japan MOFA</a
+                        >,
+                        <a href="https://crsreports.congress.gov/product/pdf/R/R42761"
+                            >US Congressional Research Service</a
+                        >,
+                        <a href="https://www.britannica.com/place/Senkaku-Islands">Britannica</a>.
+                    </p>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>
