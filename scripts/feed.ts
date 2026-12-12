@@ -3,7 +3,7 @@
 import { readFileSync, writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
 
-// Public page address; set the real GitHub Pages URL here or with the SITE env variable
+// Public page address; the SITE env variable overrides it
 const SITE = (process.env.SITE ?? "https://japan-under-pressure.github.io").replace(/\/$/, "")
 const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8")
 const xml = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`)
