@@ -322,7 +322,10 @@
         "map": "https://www.google.com/maps/search/?api=1&query=Kume%20Island",
         "text": "At about 3:45 pm, the Japan Coast Guard sees a Chinese research ship lowering a wire-like object into the sea inside Japan's exclusive economic zone, about 257 km northwest of Kume Island, and a coast guard plane radios it to stop. The same day a Japanese foreign ministry division director protests to China that the survey is in an area different from the one notified in advance, calling it unacceptable and extremely regrettable. It is the third such case in Japan's zone in 2025, after 11 and 26 May.",
         "topics": ["japan-protest", "survey"],
-        "sources": ["https://www.nikkei.com/article/DGXZQOJC074TH0X00C25A8000000/"],
+        "sources": [
+            "https://www.nikkei.com/article/DGXZQOJC074TH0X00C25A8000000/",
+            "https://www.rips.or.jp/en/newsletter/vol-27-augst-15-2025/"
+        ],
         "minor": true
     },
     {
@@ -852,10 +855,6 @@
         "sources": [
             "https://news.usni.org/2025/12/09/russian-chinese-bombers-fly-joint-patrol-near-japan-south-korea"
         ],
-        "context": {
-            "text": "On 7 November Prime Minister Sanae Takaichi told Japan's parliament that a Chinese attack on Taiwan could threaten Japan's survival.",
-            "source": "https://cen.acs.org/business/specialty-chemicals/China-Japan-tension-hits-chemical/104/web/2026/01"
-        },
         "china": {
             "text": "China's defense ministry says the patrol was carried out as part of \"the two militaries' annual cooperation plan\".",
             "source": "https://web.archive.org/web/20251210021834/https://www.japantimes.co.jp/news/2025/12/10/japan/china-russia-joint-air-patrol/"
@@ -1606,7 +1605,7 @@
         "kind": "diplomacy",
         "place": "Shenzhen",
         "map": "https://www.google.com/maps/search/?api=1&query=Shenzhen",
-        "text": "Arriving for the APEC summit in Shenzhen, Prime Minister Sanae Takaichi is met off her plane by Zhang Qiyue, a retired former ambassador, Reuters reports. Other leaders are met by senior officials, military bands and crowds of young people waving flowers; she gets a modest guard of honour, The Guardian reports. Chief Cabinet Secretary Minoru Kihara says the host extended the customary courtesies to her, as to the other leaders.",
+        "text": "Arriving for the APEC summit in Shenzhen, Prime Minister Sanae Takaichi is met off her plane by Zhang Qiyue, a retired former ambassador, Reuters reports. Other leaders are met mainly by serving ministerial-level officials, The Standard reports. Chief Cabinet Secretary Minoru Kihara says the host extended the customary courtesies to her, as to the other leaders.",
         "sources": [
             "https://www.koreatimes.co.kr/world/20261120/from-tarmac-to-apec-summit-table-japans-pm-cuts-a-lonely-figure",
             "https://www.theguardian.com/world/2026/nov/19/china-gives-japan-pm-frosty-welcome-apec",
