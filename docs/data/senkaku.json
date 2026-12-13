@@ -2,7 +2,7 @@
     "credit": "Japan Coast Guard, monthly tables of China Coast Guard ships near the Senkaku Islands",
     "url": "https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html",
     "license": "PDL1.0",
-    "asOf": "2026-11-05",
+    "asOf": "2026-12-10",
     "days": {
         "2012": [null, null, null, null, null, null, null, null, 9, 22, 27, 21],
         "2013": [18, 17, 22, 21, 29, 21, 24, 21, 20, 7, 15, 17],
@@ -18,6 +18,6 @@
         "2023": [28, 28, 31, 30, 29, 29, 28, 29, 30, 31, 30, 29],
         "2024": [31, 29, 31, 30, 31, 30, 27, 31, 30, 25, 29, 31],
         "2025": [31, 28, 31, 30, 31, 30, 31, 31, 30, 27, 26, 31],
-        "2026": [31, 28, 31, 30, 31, 30, 28, 30, 30, 28, 5]
+        "2026": [31, 28, 31, 30, 31, 30, 28, 30, 30, 28, 30, 10]
     }
 }
