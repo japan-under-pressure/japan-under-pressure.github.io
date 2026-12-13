@@ -58,4 +58,8 @@ while (
     if (month > 12) [year, month] = [year + 1, 1]
 }
 
-writeFileSync(FILE, JSON.stringify(data, null, 4))
+// Keep each year's months on one line
+const json = JSON.stringify(data, null, 4).replace(/\[[^[\]{}]*\]/g, (list) =>
+    list.replace(/\s+/g, " ").replace("[ ", "[").replace(" ]", "]"),
+)
+writeFileSync(FILE, json)
